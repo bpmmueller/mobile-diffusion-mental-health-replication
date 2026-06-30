@@ -1,0 +1,9 @@
+spec_id,outcome,measure,age_group,sex,window,year_min,year_max,candidate_obs,candidate_countries,missing_outcome_obs,missing_mobile_obs,missing_gdp_obs,missing_mobile_or_gdp_obs,analysis_obs,analysis_countries
+TWFE_001_anxiety_era_2000_2019,anxiety,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,295,364,3716,190
+TWFE_001_anxiety_era_2005_2019,anxiety,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,218,270,2790,190
+TWFE_001_anxiety_full_1990_2021,anxiety,prevalence,all_ages,both,full_1990_2021,1990,2021,6528,204,0,346,517,637,5891,190
+TWFE_001_anxiety_pre_covid_1990_2019,anxiety,prevalence,all_ages,both,pre_covid_1990_2019,1990,2019,6120,204,0,332,489,609,5511,190
+TWFE_001_depression_era_2000_2019,depression,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,295,364,3716,190
+TWFE_001_depression_era_2005_2019,depression,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,218,270,2790,190
+TWFE_001_depression_full_1990_2021,depression,prevalence,all_ages,both,full_1990_2021,1990,2021,6528,204,0,346,517,637,5891,190
+TWFE_001_depression_pre_covid_1990_2019,depression,prevalence,all_ages,both,pre_covid_1990_2019,1990,2019,6120,204,0,332,489,609,5511,190

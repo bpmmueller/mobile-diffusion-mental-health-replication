@@ -1,0 +1,100 @@
+age_std,iso3,canonical_country,age_start,age_end,first_treat_second_year,g_persist_period,first_persist_year,has_pre_g,has_post_g,first_att_support,context_risk_drop,sample_variant
+25_29,BEN,Benin,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+25_29,CHN,China,25,29,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+25_29,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+25_29,MLI,Mali,25,29,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+25_29,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+30_34,BEN,Benin,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+30_34,CHN,China,30,34,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+30_34,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+30_34,MLI,Mali,30,34,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+30_34,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+35_39,BEN,Benin,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,drop_IRN_SDN_ZWE
+35_39,CHN,China,35,39,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+35_39,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+35_39,MLI,Mali,35,39,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+35_39,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,drop_IRN_SDN_ZWE
+25_29,BEN,Benin,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,full_sample
+25_29,CHN,China,25,29,0,2012,2012,1,1,1,0,full_sample
+25_29,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,full_sample
+25_29,MLI,Mali,25,29,0,2012,2012,1,1,1,0,full_sample
+25_29,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,full_sample
+25_29,IRN,Iran,25,29,0,2012,2012,1,1,1,1,full_sample
+25_29,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,full_sample
+25_29,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,full_sample
+30_34,BEN,Benin,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,full_sample
+30_34,CHN,China,30,34,0,2012,2012,1,1,1,0,full_sample
+30_34,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,full_sample
+30_34,MLI,Mali,30,34,0,2012,2012,1,1,1,0,full_sample
+30_34,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,full_sample
+30_34,IRN,Iran,30,34,0,2012,2012,1,1,1,1,full_sample
+30_34,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,full_sample
+30_34,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,full_sample
+35_39,BEN,Benin,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,full_sample
+35_39,CHN,China,35,39,0,2012,2012,1,1,1,0,full_sample
+35_39,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,full_sample
+35_39,MLI,Mali,35,39,0,2012,2012,1,1,1,0,full_sample
+35_39,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,full_sample
+35_39,IRN,Iran,35,39,0,2012,2012,1,1,1,1,full_sample
+35_39,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,full_sample
+35_39,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,full_sample

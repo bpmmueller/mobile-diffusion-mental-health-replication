@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="92" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Placebo outcome prevalence, all ages</text>
+<text x="92" y="78" font-family="Arial, sans-serif" font-size="15" fill="#555555">Unweighted cross-country mean prevalence indexed to 1990 = 100</text>
+<line x1="92" y1="636.00" x2="1078" y2="636.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="641.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="92" y1="463.33" x2="1078" y2="463.33" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="468.33" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">50</text>
+<line x1="92" y1="290.67" x2="1078" y2="290.67" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="295.67" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">100</text>
+<line x1="92" y1="118.00" x2="1078" y2="118.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="123.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">150</text>
+<line x1="92.00" y1="118" x2="92.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="92.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1990</text>
+<line x1="251.03" y1="118" x2="251.03" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="251.03" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1995</text>
+<line x1="410.06" y1="118" x2="410.06" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="410.06" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2000</text>
+<line x1="569.10" y1="118" x2="569.10" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="569.10" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2005</text>
+<line x1="728.13" y1="118" x2="728.13" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="728.13" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="887.16" y1="118" x2="887.16" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="887.16" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2015</text>
+<line x1="1046.19" y1="118" x2="1046.19" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1046.19" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2020</text>
+<line x1="1078.00" y1="118" x2="1078.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1078.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2021</text>
+<line x1="791.74" y1="118" x2="791.74" y2="636" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,5"/>
+<text x="799.74" y="136" font-family="Arial, sans-serif" font-size="12" fill="#555555">2012 reference</text>
+<line x1="92" y1="636" x2="1078" y2="636" stroke="#333333" stroke-width="1.4"/>
+<line x1="92" y1="118" x2="92" y2="636" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="698" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,377.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Index, 1990 = 100</text>
+<polyline points="92.00,290.67 123.81,288.75 155.61,286.83 187.42,284.85 219.23,282.83 251.03,280.75 282.84,278.58 314.65,276.33 346.45,274.03 378.26,271.70 410.06,269.36 441.87,267.08 473.68,264.84 505.48,262.60 537.29,260.32 569.10,257.98 600.90,255.38 632.71,252.48 664.52,249.51 696.32,246.68 728.13,244.18 759.94,241.95 791.74,239.67 823.55,237.43 855.35,235.32 887.16,233.41 918.97,231.68 950.77,230.06 982.58,228.49 1014.39,226.98 1046.19,225.99 1078.00,224.31" fill="none" stroke="#6A6A6A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.00,290.67 123.81,290.00 155.61,289.45 187.42,288.77 219.23,287.88 251.03,286.82 282.84,285.67 314.65,284.32 346.45,282.77 378.26,281.36 410.06,279.81 441.87,278.32 473.68,277.03 505.48,275.98 537.29,274.46 569.10,273.15 600.90,271.59 632.71,269.99 664.52,268.31 696.32,266.85 728.13,265.27 759.94,266.18 791.74,269.27 823.55,273.29 855.35,277.07 887.16,279.16 918.97,280.23 950.77,281.11 982.58,281.46 1014.39,280.58 1046.19,278.43 1078.00,276.21" fill="none" stroke="#2F7F89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="798" y1="86" x2="830" y2="86" stroke="#6A6A6A" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="91" font-family="Arial, sans-serif" font-size="13" fill="#333333">Schizophrenia</text>
+<line x1="798" y1="110" x2="830" y2="110" stroke="#2F7F89" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">Unintentional injuries</text>
+<text x="1078" y="700" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: GBD, ICT, and World Bank cleaned panel. Descriptive only.</text>
+</svg>

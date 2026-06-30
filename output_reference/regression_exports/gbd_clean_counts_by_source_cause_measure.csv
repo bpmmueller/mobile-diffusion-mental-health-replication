@@ -1,0 +1,7 @@
+source_group,cause_std,measure_std,metric_std,rows
+anxiety_selfharm,anxiety,prevalence,percent,235008
+anxiety_selfharm,self_harm,prevalence,percent,235008
+depression_all_ages_split,depression,incidence,percent,313344
+depression_all_ages_split,depression,prevalence,percent,313344
+placebo,schizophrenia,prevalence,percent,235008
+placebo,unintentional_injuries,prevalence,percent,235008

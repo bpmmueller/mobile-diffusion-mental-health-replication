@@ -1,0 +1,5 @@
+spec_id,outcome,measure,age_group,sex,window,year_min,year_max,candidate_obs,candidate_countries,missing_outcome_obs,missing_mobile_obs,missing_internet_obs,missing_broadband_obs,missing_any_exposure_obs,missing_gdp_obs,missing_any_exp_gdp_obs,analysis_obs,analysis_countries
+TWFE_007_anxiety_era_2000_2019,anxiety,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,269,869,961,295,1054,3026,189
+TWFE_007_anxiety_era_2005_2019,anxiety,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,200,325,409,218,488,2572,188
+TWFE_007_depression_era_2000_2019,depression,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,269,869,961,295,1054,3026,189
+TWFE_007_depression_era_2005_2019,depression,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,200,325,409,218,488,2572,188

@@ -1,0 +1,220 @@
+age_std,iso3,canonical_country,first_att_support,has_pre_g,has_post_g,age_start,age_end,first_persist_year,g_persist_period,exposure,exposure_var,exposure_label,threshold,threshold_label
+25_29,ALB,Albania,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,ARM,Armenia,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,ECU,Ecuador,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,GEO,Georgia,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,PLW,Palau,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,SUR,Suriname,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,THA,Thailand,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,VNM,Vietnam,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,ALB,Albania,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,ARM,Armenia,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,ECU,Ecuador,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,GEO,Georgia,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,PLW,Palau,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,SUR,Suriname,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,THA,Thailand,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+30_34,VNM,Vietnam,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,ALB,Albania,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,ARM,Armenia,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,ECU,Ecuador,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,GEO,Georgia,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,PLW,Palau,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,SUR,Suriname,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,THA,Thailand,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+35_39,VNM,Vietnam,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5
+25_29,ARG,Argentina,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,ATG,Antigua and Barbuda,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,AZE,Azerbaijan,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,BHS,Bahamas,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,CHN,China,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,GEO,Georgia,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,MDA,Moldova,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,MEX,Mexico,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,MUS,Mauritius,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,SYC,Seychelles,1,1,1,25,29,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,TUR,Turkey,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,ARG,Argentina,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,ATG,Antigua and Barbuda,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,AZE,Azerbaijan,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,BHS,Bahamas,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,CHN,China,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,GEO,Georgia,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,MDA,Moldova,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,MEX,Mexico,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,MUS,Mauritius,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,SYC,Seychelles,1,1,1,30,34,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+30_34,TUR,Turkey,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,ARG,Argentina,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,ATG,Antigua and Barbuda,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,AZE,Azerbaijan,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,BHS,Bahamas,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,CHN,China,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,GEO,Georgia,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,MDA,Moldova,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,MEX,Mexico,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,MUS,Mauritius,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,SYC,Seychelles,1,1,1,35,39,2012,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+35_39,TUR,Turkey,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10
+25_29,BHR,Bahrain,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+25_29,BLR,Belarus,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+25_29,HRV,Croatia,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+25_29,SMR,San Marino,0,0,1,25,29,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+30_34,BHR,Bahrain,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+30_34,BLR,Belarus,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+30_34,HRV,Croatia,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+30_34,SMR,San Marino,0,0,1,30,34,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+35_39,BHR,Bahrain,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+35_39,BLR,Belarus,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+35_39,HRV,Croatia,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+35_39,SMR,San Marino,0,0,1,35,39,2011,2012,broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20
+25_29,BOL,Bolivia,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,EGY,Egypt,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,FJI,Fiji,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,FSM,Micronesia (country),1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,PRY,Paraguay,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,THA,Thailand,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,TON,Tonga,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,UKR,Ukraine,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,ZAF,South Africa,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,BOL,Bolivia,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,EGY,Egypt,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,FJI,Fiji,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,FSM,Micronesia (country),1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,PRY,Paraguay,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,THA,Thailand,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,TON,Tonga,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,UKR,Ukraine,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+30_34,ZAF,South Africa,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,BOL,Bolivia,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,EGY,Egypt,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,FJI,Fiji,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,FSM,Micronesia (country),1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,PRY,Paraguay,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,THA,Thailand,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,TON,Tonga,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,UKR,Ukraine,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+35_39,ZAF,South Africa,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),25,25
+25_29,ARG,Argentina,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,ATG,Antigua and Barbuda,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,AZE,Azerbaijan,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,BGR,Bulgaria,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,BHS,Bahamas,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,CHL,Chile,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,GRC,Greece,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,KAZ,Kazakhstan,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,LBN,Lebanon,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,MAR,Morocco,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,MNE,Montenegro,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,OMN,Oman,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,PRI,Puerto Rico,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,RUS,Russia,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,SAU,Saudi Arabia,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,TTO,Trinidad and Tobago,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,URY,Uruguay,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,ARG,Argentina,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,ATG,Antigua and Barbuda,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,AZE,Azerbaijan,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,BGR,Bulgaria,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,BHS,Bahamas,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,CHL,Chile,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,GRC,Greece,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,KAZ,Kazakhstan,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,LBN,Lebanon,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,MAR,Morocco,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,MNE,Montenegro,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,OMN,Oman,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,PRI,Puerto Rico,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,RUS,Russia,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,SAU,Saudi Arabia,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,TTO,Trinidad and Tobago,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+30_34,URY,Uruguay,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,ARG,Argentina,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,ATG,Antigua and Barbuda,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,AZE,Azerbaijan,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,BGR,Bulgaria,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,BHS,Bahamas,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,CHL,Chile,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,GRC,Greece,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,KAZ,Kazakhstan,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,LBN,Lebanon,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,MAR,Morocco,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,MNE,Montenegro,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,OMN,Oman,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,PRI,Puerto Rico,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,RUS,Russia,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,SAU,Saudi Arabia,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,TTO,Trinidad and Tobago,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+35_39,URY,Uruguay,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),50,50
+25_29,ARE,United Arab Emirates,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+25_29,BHR,Bahrain,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+25_29,EST,Estonia,0,0,1,25,29,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+25_29,IRL,Ireland,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+25_29,SVK,Slovakia,1,1,1,25,29,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+30_34,ARE,United Arab Emirates,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+30_34,BHR,Bahrain,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+30_34,EST,Estonia,0,0,1,30,34,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+30_34,IRL,Ireland,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+30_34,SVK,Slovakia,1,1,1,30,34,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+35_39,ARE,United Arab Emirates,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+35_39,BHR,Bahrain,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+35_39,EST,Estonia,0,0,1,35,39,2011,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+35_39,IRL,Ireland,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+35_39,SVK,Slovakia,1,1,1,35,39,2012,2012,internet,internet_users_pct,Individuals using Internet (% population),75,75
+25_29,BEN,Benin,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,BOL,Bolivia,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,CHN,China,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,CIV,Cote d'Ivoire,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,CPV,Cape Verde,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,CRI,Costa Rica,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,GHA,Ghana,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,IRN,Iran,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,IRQ,Iraq,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,KHM,Cambodia,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,LSO,Lesotho,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,MCO,Monaco,0,0,0,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,MDA,Moldova,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,MLI,Mali,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,NIC,Nicaragua,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,SDN,Sudan,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,SEN,Senegal,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,TKM,Turkmenistan,0,0,1,25,29,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+25_29,ZWE,Zimbabwe,1,1,1,25,29,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,BEN,Benin,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,BOL,Bolivia,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,CHN,China,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,CIV,Cote d'Ivoire,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,CPV,Cape Verde,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,CRI,Costa Rica,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,GHA,Ghana,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,IRN,Iran,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,IRQ,Iraq,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,KHM,Cambodia,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,LSO,Lesotho,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,MCO,Monaco,0,0,0,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,MDA,Moldova,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,MLI,Mali,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,NIC,Nicaragua,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,SDN,Sudan,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,SEN,Senegal,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,TKM,Turkmenistan,0,0,1,30,34,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+30_34,ZWE,Zimbabwe,1,1,1,30,34,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,BEN,Benin,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,BOL,Bolivia,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,CHN,China,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,CIV,Cote d'Ivoire,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,CPV,Cape Verde,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,CRI,Costa Rica,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,GHA,Ghana,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,IRN,Iran,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,IRQ,Iraq,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,KHM,Cambodia,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,LSO,Lesotho,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,MCO,Monaco,0,0,0,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,MDA,Moldova,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,MLI,Mali,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,NIC,Nicaragua,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,SDN,Sudan,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,SEN,Senegal,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,TKM,Turkmenistan,0,0,1,35,39,2011,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75
+35_39,ZWE,Zimbabwe,1,1,1,35,39,2012,2012,mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75

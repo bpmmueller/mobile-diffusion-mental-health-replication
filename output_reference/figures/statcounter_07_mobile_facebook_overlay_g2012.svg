@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="78" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Mobile diffusion and Facebook dominance: G2012 countries</text>
+<text x="78" y="76" font-family="Arial, sans-serif" font-size="15" fill="#666666">Mobile subscriptions per 100 and Facebook share of StatCounter social-media referrals</text>
+<line x1="78" y1="100" x2="114" y2="100" stroke="#3E7A58" stroke-width="3" stroke-linecap="round"/>
+<text x="122" y="105" font-family="Arial, sans-serif" font-size="13" fill="#222222">Mobile subscriptions per 100</text>
+<line x1="328" y1="100" x2="364" y2="100" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="372" y="105" font-family="Arial, sans-serif" font-size="13" fill="#222222">Facebook referral share</text>
+<line x1="578" y1="100" x2="614" y2="100" stroke="#B64A4A" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="622" y="105" font-family="Arial, sans-serif" font-size="13" fill="#222222">75 threshold</text>
+<text x="78.0" y="100.0" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222">Lesotho</text>
+<text x="629.0" y="100.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#666666">mobile75: 2012; FB at/after: 88.5</text>
+<line x1="78.0" y1="430.00" x2="629.0" y2="430.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="434.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">0</text>
+<line x1="78.0" y1="332.50" x2="629.0" y2="332.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="336.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">50</text>
+<line x1="78.0" y1="283.75" x2="629.0" y2="283.75" stroke="#B64A4A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="68.0" y="287.75" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">75</text>
+<line x1="78.0" y1="235.00" x2="629.0" y2="235.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="239.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">100</text>
+<line x1="78.0" y1="137.50" x2="629.0" y2="137.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="141.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">150</text>
+<line x1="78.00" y1="118.0" x2="78.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="78.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2000</text>
+<line x1="223.00" y1="118.0" x2="223.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="223.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2005</text>
+<line x1="368.00" y1="118.0" x2="368.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="368.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2010</text>
+<line x1="513.00" y1="118.0" x2="513.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="513.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2015</text>
+<line x1="629.00" y1="118.0" x2="629.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="629.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2019</text>
+<line x1="426.00" y1="118.0" x2="426.00" y2="430.0" stroke="#3E7A58" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="78.0" y1="430.0" x2="629.0" y2="430.0" stroke="#333333" stroke-width="1.2"/>
+<line x1="78.0" y1="118.0" x2="78.0" y2="430.0" stroke="#333333" stroke-width="1.2"/>
+<polyline points="78.00,427.89 107.00,424.44 136.00,416.53 165.00,417.68 194.00,410.73 223.00,405.37 252.00,394.69 281.00,382.57 310.00,372.02 339.00,365.85 368.00,334.81 397.00,312.07 426.00,283.39 455.00,261.67 484.00,230.95 513.00,233.01 542.00,222.35 571.00,216.12 600.00,289.64 629.00,282.67" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="339.00,306.04 368.00,283.78 397.00,247.47 426.00,257.42 455.00,259.33 484.00,253.56 513.00,248.14 542.00,246.14 571.00,264.42 600.00,284.48 629.00,319.82" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="687.0" y="100.0" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222">Mali</text>
+<text x="1238.0" y="100.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#666666">mobile75: 2012; FB at/after: 90.4</text>
+<line x1="687.0" y1="430.00" x2="1238.0" y2="430.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="434.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">0</text>
+<line x1="687.0" y1="332.50" x2="1238.0" y2="332.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="336.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">50</text>
+<line x1="687.0" y1="283.75" x2="1238.0" y2="283.75" stroke="#B64A4A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="677.0" y="287.75" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">75</text>
+<line x1="687.0" y1="235.00" x2="1238.0" y2="235.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="239.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">100</text>
+<line x1="687.0" y1="137.50" x2="1238.0" y2="137.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="141.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">150</text>
+<line x1="687.00" y1="118.0" x2="687.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="687.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2000</text>
+<line x1="832.00" y1="118.0" x2="832.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="832.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2005</text>
+<line x1="977.00" y1="118.0" x2="977.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="977.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2010</text>
+<line x1="1122.00" y1="118.0" x2="1122.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1122.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2015</text>
+<line x1="1238.00" y1="118.0" x2="1238.00" y2="430.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1238.00" y="450.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2019</text>
+<line x1="1035.00" y1="118.0" x2="1035.00" y2="430.0" stroke="#3E7A58" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="687.0" y1="430.0" x2="1238.0" y2="430.0" stroke="#333333" stroke-width="1.2"/>
+<line x1="687.0" y1="118.0" x2="687.0" y2="430.0" stroke="#333333" stroke-width="1.2"/>
+<polyline points="687.00,429.82 716.00,429.60 745.00,429.25 774.00,426.09 803.00,423.78 832.00,418.73 861.00,408.34 890.00,394.95 919.00,383.92 948.00,372.14 977.00,336.57 1006.00,298.43 1035.00,257.46 1064.00,203.52 1093.00,168.85 1122.00,185.63 1151.00,219.17 1180.00,207.51 1209.00,215.23 1238.00,212.64" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="948.00,315.66 977.00,280.12 1006.00,256.82 1035.00,253.80 1064.00,249.02 1093.00,239.73 1122.00,240.14 1151.00,241.05 1180.00,241.07 1209.00,243.70 1238.00,244.57" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78.0" y="482.0" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222">Senegal</text>
+<text x="629.0" y="482.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#666666">mobile75: 2012; FB at/after: 93.3</text>
+<line x1="78.0" y1="812.00" x2="629.0" y2="812.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="816.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">0</text>
+<line x1="78.0" y1="714.50" x2="629.0" y2="714.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="718.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">50</text>
+<line x1="78.0" y1="665.75" x2="629.0" y2="665.75" stroke="#B64A4A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="68.0" y="669.75" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">75</text>
+<line x1="78.0" y1="617.00" x2="629.0" y2="617.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="621.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">100</text>
+<line x1="78.0" y1="519.50" x2="629.0" y2="519.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="68.0" y="523.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">150</text>
+<line x1="78.00" y1="500.0" x2="78.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="78.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2000</text>
+<line x1="223.00" y1="500.0" x2="223.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="223.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2005</text>
+<line x1="368.00" y1="500.0" x2="368.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="368.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2010</text>
+<line x1="513.00" y1="500.0" x2="513.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="513.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2015</text>
+<line x1="629.00" y1="500.0" x2="629.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="629.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2019</text>
+<line x1="426.00" y1="500.0" x2="426.00" y2="812.0" stroke="#3E7A58" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="78.0" y1="812.0" x2="629.0" y2="812.0" stroke="#333333" stroke-width="1.2"/>
+<line x1="78.0" y1="500.0" x2="78.0" y2="812.0" stroke="#333333" stroke-width="1.2"/>
+<polyline points="78.00,806.97 107.00,806.08 136.00,801.40 165.00,797.38 194.00,791.56 223.00,781.26 252.00,760.36 281.00,750.77 310.00,723.49 339.00,701.64 368.00,682.15 397.00,670.35 426.00,642.95 455.00,623.62 484.00,611.29 513.00,608.81 542.00,611.25 571.00,609.27 600.00,604.67 629.00,594.09" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="339.00,706.86 368.00,662.36 397.00,645.19 426.00,630.12 455.00,622.50 484.00,620.86 513.00,622.47 542.00,623.98 571.00,621.09 600.00,624.59 629.00,639.03" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="687.0" y="482.0" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222">China</text>
+<text x="1238.0" y="482.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#666666">mobile75: 2012; FB at/after: 14.1</text>
+<line x1="687.0" y1="812.00" x2="1238.0" y2="812.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="816.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">0</text>
+<line x1="687.0" y1="714.50" x2="1238.0" y2="714.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="718.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">50</text>
+<line x1="687.0" y1="665.75" x2="1238.0" y2="665.75" stroke="#B64A4A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="677.0" y="669.75" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">75</text>
+<line x1="687.0" y1="617.00" x2="1238.0" y2="617.00" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="621.00" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">100</text>
+<line x1="687.0" y1="519.50" x2="1238.0" y2="519.50" stroke="#E7E7E7" stroke-width="1"/>
+<text x="677.0" y="523.50" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#666666">150</text>
+<line x1="687.00" y1="500.0" x2="687.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="687.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2000</text>
+<line x1="832.00" y1="500.0" x2="832.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="832.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2005</text>
+<line x1="977.00" y1="500.0" x2="977.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="977.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2010</text>
+<line x1="1122.00" y1="500.0" x2="1122.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1122.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2015</text>
+<line x1="1238.00" y1="500.0" x2="1238.00" y2="812.0" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1238.00" y="832.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">2019</text>
+<line x1="1035.00" y1="500.0" x2="1035.00" y2="812.0" stroke="#3E7A58" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="687.0" y1="812.0" x2="1238.0" y2="812.0" stroke="#333333" stroke-width="1.2"/>
+<line x1="687.0" y1="500.0" x2="687.0" y2="812.0" stroke="#333333" stroke-width="1.2"/>
+<polyline points="687.00,798.85 716.00,789.81 745.00,780.64 774.00,771.16 803.00,761.65 832.00,753.21 861.00,743.53 890.00,731.24 919.00,717.99 948.00,703.19 977.00,687.76 1006.00,670.29 1035.00,653.30 1064.00,637.83 1093.00,630.95 1122.00,631.23 1151.00,622.14 1180.00,608.76 1209.00,585.04 1238.00,572.51" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="948.00,798.91 977.00,794.29 1006.00,776.49 1035.00,784.50 1064.00,781.42 1093.00,768.53 1122.00,756.38 1151.00,743.02 1180.00,713.64 1209.00,754.33 1238.00,773.03" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1238" y="876" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Common vertical scale: 0-160. StatCounter Facebook series starts in 2009. Sources: ITU/World Bank sidecar; StatCounter Global Stats.</text>
+</svg>

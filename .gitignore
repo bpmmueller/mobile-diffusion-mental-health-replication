@@ -1,0 +1,42 @@
+# Raw and generated data are not committed by default.
+data/raw/**
+data/derived/**
+data/analysis/**
+!data/raw/
+!data/raw/README.md
+!data/raw/gbd/
+!data/raw/gbd/README_GBD_DATA_NOT_INCLUDED.md
+!data/raw/gbd/placebo/
+!data/raw/gbd/placebo/README.md
+!data/raw/ict_gdp/
+!data/raw/ict_gdp/README.md
+!data/raw/statcounter/
+!data/raw/statcounter/README.md
+!data/derived/
+!data/derived/README.md
+!data/analysis/
+!data/analysis/README.md
+
+# Fresh-run outputs are generated locally.
+outputs/**
+!outputs/
+!outputs/logs/
+!outputs/logs/.gitkeep
+!outputs/tables/
+!outputs/tables/.gitkeep
+!outputs/figures/
+!outputs/figures/.gitkeep
+!outputs/regression_exports/
+!outputs/regression_exports/.gitkeep
+!outputs/archived_results/
+!outputs/archived_results/.gitkeep
+
+# Temporary and binary working files.
+__pycache__/
+*.pyc
+*.tmp
+*.gph
+*.smcl
+Thumbs.db
+.DS_Store
+

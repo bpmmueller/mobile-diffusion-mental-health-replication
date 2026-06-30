@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="86" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Facebook share in context-risk countries</text>
+<text x="86" y="76" font-family="Arial, sans-serif" font-size="15" fill="#555555">Iran, Sudan, Zimbabwe, and Myanmar</text>
+<line x1="86" y1="616.00" x2="1074" y2="616.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="621.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="86" y1="515.20" x2="1074" y2="515.20" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="520.20" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">20</text>
+<line x1="86" y1="414.40" x2="1074" y2="414.40" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="419.40" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">40</text>
+<line x1="86" y1="313.60" x2="1074" y2="313.60" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="318.60" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">60</text>
+<line x1="86" y1="212.80" x2="1074" y2="212.80" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="217.80" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">80</text>
+<line x1="86" y1="112.00" x2="1074" y2="112.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="117.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">100</text>
+<line x1="86.00" y1="112" x2="86.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="86.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2009</text>
+<line x1="184.80" y1="112" x2="184.80" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="184.80" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="382.40" y1="112" x2="382.40" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="382.40" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2012</text>
+<line x1="580.00" y1="112" x2="580.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="580.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2014</text>
+<line x1="777.60" y1="112" x2="777.60" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="777.60" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2016</text>
+<line x1="975.20" y1="112" x2="975.20" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="975.20" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2018</text>
+<line x1="1074.00" y1="112" x2="1074.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1074.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2019</text>
+<line x1="86" y1="616" x2="1074" y2="616" stroke="#333333" stroke-width="1.4"/>
+<line x1="86" y1="112" x2="86" y2="616" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="678" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,364.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Share of social-media referrals (%)</text>
+<polyline points="86.00,358.08 184.80,357.83 283.60,188.80 382.40,250.89 481.20,181.98 580.00,137.41 678.80,272.86 777.60,255.72 876.40,421.35 975.20,393.71 1074.00,532.94" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,170.90 184.80,143.73 283.60,130.41 382.40,149.21 481.20,139.02 580.00,154.90 678.80,154.55 777.60,137.56 876.40,186.39 975.20,336.21 1074.00,348.14" fill="none" stroke="#A6782A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,308.51 184.80,200.28 283.60,157.99 382.40,129.36 481.20,116.35 580.00,131.83 678.80,136.08 777.60,143.68 876.40,252.38 975.20,337.93 1074.00,422.75" fill="none" stroke="#B64A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,296.86 184.80,139.46 283.60,125.31 382.40,139.71 481.20,143.46 580.00,124.52 678.80,130.27 777.60,174.58 876.40,131.68 975.20,154.26 1074.00,144.52" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="104" y1="94" x2="134" y2="94" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="142" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">IRN</text>
+<line x1="216" y1="94" x2="246" y2="94" stroke="#A6782A" stroke-width="3" stroke-linecap="round"/>
+<text x="254" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">SDN</text>
+<line x1="328" y1="94" x2="358" y2="94" stroke="#B64A4A" stroke-width="3" stroke-linecap="round"/>
+<text x="366" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">ZWE</text>
+<line x1="440" y1="94" x2="470" y2="94" stroke="#3E7A58" stroke-width="3" stroke-linecap="round"/>
+<text x="478" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">MMR</text>
+<text x="1074" y="680" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: StatCounter Global Stats. Referral/page-view shares; descriptive pilot.</text>
+</svg>

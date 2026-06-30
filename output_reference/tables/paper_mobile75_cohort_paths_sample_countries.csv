@@ -1,0 +1,179 @@
+iso3,canonical_country,first_persist_year,g_persist_period,cohort_label,plot_group,treatment_status
+AFG,Afghanistan,,0,Never treated,0,never_or_no_clean_post
+AGO,Angola,,0,Never treated,0,never_or_no_clean_post
+BDI,Burundi,,0,Never treated,0,never_or_no_clean_post
+BLZ,Belize,,0,Never treated,0,never_or_no_clean_post
+CAF,Central African Republic,,0,Never treated,0,never_or_no_clean_post
+COD,Democratic Republic of Congo,,0,Never treated,0,never_or_no_clean_post
+COM,Comoros,2020.0,0,Never treated,0,never_or_no_clean_post
+DJI,Djibouti,,0,Never treated,0,never_or_no_clean_post
+ETH,Ethiopia,,0,Never treated,0,never_or_no_clean_post
+FSM,Micronesia (country),,0,Never treated,0,never_or_no_clean_post
+GNQ,Equatorial Guinea,,0,Never treated,0,never_or_no_clean_post
+HTI,Haiti,,0,Never treated,0,never_or_no_clean_post
+KIR,Kiribati,,0,Never treated,0,never_or_no_clean_post
+LAO,Laos,,0,Never treated,0,never_or_no_clean_post
+LBN,Lebanon,2020.0,0,Never treated,0,never_or_no_clean_post
+LBR,Liberia,,0,Never treated,0,never_or_no_clean_post
+MDG,Madagascar,,0,Never treated,0,never_or_no_clean_post
+MHL,Marshall Islands,,0,Never treated,0,never_or_no_clean_post
+MOZ,Mozambique,,0,Never treated,0,never_or_no_clean_post
+MWI,Malawi,,0,Never treated,0,never_or_no_clean_post
+NER,Niger,,0,Never treated,0,never_or_no_clean_post
+PAK,Pakistan,2020.0,0,Never treated,0,never_or_no_clean_post
+PNG,Papua New Guinea,,0,Never treated,0,never_or_no_clean_post
+SLB,Solomon Islands,,0,Never treated,0,never_or_no_clean_post
+SOM,Somalia,,0,Never treated,0,never_or_no_clean_post
+TCD,Chad,,0,Never treated,0,never_or_no_clean_post
+TZA,Tanzania,2019.0,0,Never treated,0,never_or_no_clean_post
+UGA,Uganda,,0,Never treated,0,never_or_no_clean_post
+UZB,Uzbekistan,2019.0,0,Never treated,0,never_or_no_clean_post
+VIR,United States Virgin Islands,2019.0,0,Never treated,0,never_or_no_clean_post
+WSM,Samoa,,0,Never treated,0,never_or_no_clean_post
+BEL,Belgium,2002.0,2002,G2002,2002,treated_clean_period
+CHE,Switzerland,2002.0,2002,G2002,2002,treated_clean_period
+CZE,Czechia,2002.0,2002,G2002,2002,treated_clean_period
+DNK,Denmark,2002.0,2002,G2002,2002,treated_clean_period
+ESP,Spain,2002.0,2002,G2002,2002,treated_clean_period
+GRC,Greece,2002.0,2002,G2002,2002,treated_clean_period
+SGP,Singapore,2002.0,2002,G2002,2002,treated_clean_period
+SVN,Slovenia,2002.0,2002,G2002,2002,treated_clean_period
+AND,Andorra,2004.0,2004,G2004,2004,treated_clean_period
+ARE,United Arab Emirates,2003.0,2004,G2004,2004,treated_clean_period
+AUS,Australia,2004.0,2004,G2004,2004,treated_clean_period
+BHR,Bahrain,2004.0,2004,G2004,2004,treated_clean_period
+BMU,Bermuda,2004.0,2004,G2004,2004,treated_clean_period
+CYP,Cyprus,2003.0,2004,G2004,2004,treated_clean_period
+DEU,Germany,2003.0,2004,G2004,2004,treated_clean_period
+EST,Estonia,2003.0,2004,G2004,2004,treated_clean_period
+HUN,Hungary,2003.0,2004,G2004,2004,treated_clean_period
+KOR,South Korea,2004.0,2004,G2004,2004,treated_clean_period
+LTU,Lithuania,2004.0,2004,G2004,2004,treated_clean_period
+MNE,Montenegro,2004.0,2004,G2004,2004,treated_clean_period
+SVK,Slovakia,2004.0,2004,G2004,2004,treated_clean_period
+ARG,Argentina,2006.0,2006,G2006,2006,treated_clean_period
+ATG,Antigua and Barbuda,2005.0,2006,G2006,2006,treated_clean_period
+BGR,Bulgaria,2005.0,2006,G2006,2006,treated_clean_period
+BRB,Barbados,2005.0,2006,G2006,2006,treated_clean_period
+BRN,Brunei,2006.0,2006,G2006,2006,treated_clean_period
+CHL,Chile,2006.0,2006,G2006,2006,treated_clean_period
+DMA,Dominica,2005.0,2006,G2006,2006,treated_clean_period
+FRA,France,2005.0,2006,G2006,2006,treated_clean_period
+GRL,Greenland,2005.0,2006,G2006,2006,treated_clean_period
+HRV,Croatia,2005.0,2006,G2006,2006,treated_clean_period
+JAM,Jamaica,2006.0,2006,G2006,2006,treated_clean_period
+JPN,Japan,2005.0,2006,G2006,2006,treated_clean_period
+KNA,Saint Kitts and Nevis,2005.0,2006,G2006,2006,treated_clean_period
+LVA,Latvia,2005.0,2006,G2006,2006,treated_clean_period
+MDV,Maldives,2006.0,2006,G2006,2006,treated_clean_period
+MLT,Malta,2005.0,2006,G2006,2006,treated_clean_period
+NZL,New Zealand,2005.0,2006,G2006,2006,treated_clean_period
+POL,Poland,2005.0,2006,G2006,2006,treated_clean_period
+QAT,Qatar,2005.0,2006,G2006,2006,treated_clean_period
+ROU,Romania,2006.0,2006,G2006,2006,treated_clean_period
+RUS,Russia,2005.0,2006,G2006,2006,treated_clean_period
+SAU,Saudi Arabia,2006.0,2006,G2006,2006,treated_clean_period
+SRB,Serbia,2006.0,2006,G2006,2006,treated_clean_period
+SYC,Seychelles,2006.0,2006,G2006,2006,treated_clean_period
+TTO,Trinidad and Tobago,2006.0,2006,G2006,2006,treated_clean_period
+TUR,Turkey,2006.0,2006,G2006,2006,treated_clean_period
+UKR,Ukraine,2006.0,2006,G2006,2006,treated_clean_period
+USA,United States,2006.0,2006,G2006,2006,treated_clean_period
+VCT,Saint Vincent and the Grenadines,2006.0,2006,G2006,2006,treated_clean_period
+ZAF,South Africa,2006.0,2006,G2006,2006,treated_clean_period
+BHS,Bahamas,2007.0,2008,G2008,2008,treated_clean_period
+BIH,Bosnia and Herzegovina,2008.0,2008,G2008,2008,treated_clean_period
+BLR,Belarus,2008.0,2008,G2008,2008,treated_clean_period
+BRA,Brazil,2008.0,2008,G2008,2008,treated_clean_period
+COL,Colombia,2007.0,2008,G2008,2008,treated_clean_period
+DOM,Dominican Republic,2008.0,2008,G2008,2008,treated_clean_period
+DZA,Algeria,2007.0,2008,G2008,2008,treated_clean_period
+ECU,Ecuador,2008.0,2008,G2008,2008,treated_clean_period
+GAB,Gabon,2007.0,2008,G2008,2008,treated_clean_period
+GTM,Guatemala,2007.0,2008,G2008,2008,treated_clean_period
+HND,Honduras,2008.0,2008,G2008,2008,treated_clean_period
+JOR,Jordan,2008.0,2008,G2008,2008,treated_clean_period
+KAZ,Kazakhstan,2007.0,2008,G2008,2008,treated_clean_period
+LBY,Libya,2008.0,2008,G2008,2008,treated_clean_period
+LCA,Saint Lucia,2007.0,2008,G2008,2008,treated_clean_period
+MKD,North Macedonia,2007.0,2008,G2008,2008,treated_clean_period
+MUS,Mauritius,2008.0,2008,G2008,2008,treated_clean_period
+MYS,Malaysia,2007.0,2008,G2008,2008,treated_clean_period
+OMN,Oman,2007.0,2008,G2008,2008,treated_clean_period
+PAN,Panama,2007.0,2008,G2008,2008,treated_clean_period
+PRY,Paraguay,2007.0,2008,G2008,2008,treated_clean_period
+SLV,El Salvador,2007.0,2008,G2008,2008,treated_clean_period
+SMR,San Marino,2008.0,2008,G2008,2008,treated_clean_period
+SUR,Suriname,2008.0,2008,G2008,2008,treated_clean_period
+THA,Thailand,2007.0,2008,G2008,2008,treated_clean_period
+TUN,Tunisia,2008.0,2008,G2008,2008,treated_clean_period
+URY,Uruguay,2007.0,2008,G2008,2008,treated_clean_period
+VNM,Vietnam,2008.0,2008,G2008,2008,treated_clean_period
+ALB,Albania,2009.0,2010,G2010,2010,treated_clean_period
+ARM,Armenia,2010.0,2010,G2010,2010,treated_clean_period
+AZE,Azerbaijan,2009.0,2010,G2010,2010,treated_clean_period
+BWA,Botswana,2009.0,2010,G2010,2010,treated_clean_period
+CAN,Canada,2010.0,2010,G2010,2010,treated_clean_period
+COG,Congo,2010.0,2010,G2010,2010,treated_clean_period
+EGY,Egypt,2010.0,2010,G2010,2010,treated_clean_period
+FJI,Fiji,2010.0,2010,G2010,2010,treated_clean_period
+GEO,Georgia,2010.0,2010,G2010,2010,treated_clean_period
+GRD,Grenada,2009.0,2010,G2010,2010,treated_clean_period
+IDN,Indonesia,2010.0,2010,G2010,2010,treated_clean_period
+KGZ,Kyrgyzstan,2009.0,2010,G2010,2010,treated_clean_period
+KWT,Kuwait,2009.0,2010,G2010,2010,treated_clean_period
+LKA,Sri Lanka,2009.0,2010,G2010,2010,treated_clean_period
+MAR,Morocco,2009.0,2010,G2010,2010,treated_clean_period
+MEX,Mexico,2010.0,2010,G2010,2010,treated_clean_period
+MNG,Mongolia,2009.0,2010,G2010,2010,treated_clean_period
+MRT,Mauritania,2010.0,2010,G2010,2010,treated_clean_period
+NAM,Namibia,2009.0,2010,G2010,2010,treated_clean_period
+PER,Peru,2009.0,2010,G2010,2010,treated_clean_period
+PHL,Philippines,2009.0,2010,G2010,2010,treated_clean_period
+PLW,Palau,2010.0,2010,G2010,2010,treated_clean_period
+PRI,Puerto Rico,2010.0,2010,G2010,2010,treated_clean_period
+TJK,Tajikistan,2010.0,2010,G2010,2010,treated_clean_period
+BEN,Benin,2011.0,2012,G2012,2012,treated_clean_period
+BOL,Bolivia,2011.0,2012,G2012,2012,treated_clean_period
+CHN,China,2012.0,2012,G2012,2012,treated_clean_period
+CIV,Cote d'Ivoire,2011.0,2012,G2012,2012,treated_clean_period
+CPV,Cape Verde,2011.0,2012,G2012,2012,treated_clean_period
+CRI,Costa Rica,2011.0,2012,G2012,2012,treated_clean_period
+GHA,Ghana,2011.0,2012,G2012,2012,treated_clean_period
+IRN,Iran,2012.0,2012,G2012,2012,treated_clean_period
+IRQ,Iraq,2011.0,2012,G2012,2012,treated_clean_period
+KHM,Cambodia,2011.0,2012,G2012,2012,treated_clean_period
+LSO,Lesotho,2012.0,2012,G2012,2012,treated_clean_period
+MDA,Moldova,2011.0,2012,G2012,2012,treated_clean_period
+MLI,Mali,2012.0,2012,G2012,2012,treated_clean_period
+NIC,Nicaragua,2011.0,2012,G2012,2012,treated_clean_period
+SDN,Sudan,2012.0,2012,G2012,2012,treated_clean_period
+SEN,Senegal,2012.0,2012,G2012,2012,treated_clean_period
+TKM,Turkmenistan,2011.0,2012,G2012,2012,treated_clean_period
+ZWE,Zimbabwe,2012.0,2012,G2012,2012,treated_clean_period
+BGD,Bangladesh,2013.0,2014,G2014,2014,treated_clean_period
+BTN,Bhutan,2014.0,2014,G2014,2014,treated_clean_period
+CMR,Cameroon,2014.0,2014,G2014,2014,treated_clean_period
+GIN,Guinea,2014.0,2014,G2014,2014,treated_clean_period
+GMB,Gambia,2013.0,2014,G2014,2014,treated_clean_period
+NGA,Nigeria,2014.0,2014,G2014,2014,treated_clean_period
+NPL,Nepal,2013.0,2014,G2014,2014,treated_clean_period
+SWZ,Eswatini,2013.0,2014,G2014,2014,treated_clean_period
+TLS,East Timor,2014.0,2014,G2014,2014,treated_clean_period
+BFA,Burkina Faso,2015.0,2016,G2016,2016,treated_clean_period
+GUY,Guyana,2016.0,2016,G2016,2016,treated_clean_period
+IND,India,2015.0,2016,G2016,2016,treated_clean_period
+KEN,Kenya,2015.0,2016,G2016,2016,treated_clean_period
+MMR,Myanmar,2015.0,2016,G2016,2016,treated_clean_period
+NRU,Nauru,2015.0,2016,G2016,2016,treated_clean_period
+PSE,Palestine,2015.0,2016,G2016,2016,treated_clean_period
+SLE,Sierra Leone,2015.0,2016,G2016,2016,treated_clean_period
+STP,Sao Tome and Principe,2015.0,2016,G2016,2016,treated_clean_period
+TON,Tonga,2016.0,2016,G2016,2016,treated_clean_period
+VUT,Vanuatu,2016.0,2016,G2016,2016,treated_clean_period
+GNB,Guinea-Bissau,2017.0,2018,G2018,2018,treated_clean_period
+RWA,Rwanda,2018.0,2018,G2018,2018,treated_clean_period
+SYR,Syria,2017.0,2018,G2018,2018,treated_clean_period
+TGO,Togo,2017.0,2018,G2018,2018,treated_clean_period
+TUV,Tuvalu,2018.0,2018,G2018,2018,treated_clean_period
+ZMB,Zambia,2017.0,2018,G2018,2018,treated_clean_period

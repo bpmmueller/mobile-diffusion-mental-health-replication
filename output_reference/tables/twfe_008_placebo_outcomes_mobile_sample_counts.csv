@@ -1,0 +1,5 @@
+spec_id,outcome,measure,age_group,sex,window,year_min,year_max,candidate_obs,candidate_countries,missing_outcome_obs,missing_mobile_obs,missing_gdp_obs,missing_mobile_or_gdp_obs,analysis_obs,analysis_countries
+TWFE_008_schizophrenia_era_2000_2019,schizophrenia,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,295,364,3716,190
+TWFE_008_schizophrenia_era_2005_2019,schizophrenia,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,218,270,2790,190
+TWFE_008_unintentional_injuries_era_2000_2019,unintentional_injuries,prevalence,all_ages,both,era_2000_2019,2000,2019,4080,204,0,206,295,364,3716,190
+TWFE_008_unintentional_injuries_era_2005_2019,unintentional_injuries,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,164,218,270,2790,190

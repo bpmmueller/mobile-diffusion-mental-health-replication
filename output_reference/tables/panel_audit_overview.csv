@@ -1,0 +1,21 @@
+item,value,notes
+panel_rows,1566720,Rows in data/analysis/analysis_panel_long.csv
+iso3_countries,204,Distinct harmonized ISO3 codes
+gbd_location_keys,330,Distinct GBD location keys
+country_years,6528,Unique ISO3-year rows
+min_year,1990,Minimum GBD year
+max_year,2021,Maximum GBD year
+causes,5,Distinct standardized causes
+measures,2,Distinct standardized measures
+sex_categories,3,Distinct standardized sex categories
+age_groups,17,Distinct standardized age groups
+missing_iso3_rows,0,Rows without harmonized ISO3
+duplicate_analysis_key_rows,0,Duplicate rows by ISO3-year-sex-age-cause-measure-metric
+duplicate_country_year_source_rows,0,Distinct source values with duplicate ISO3-year rows
+crosswalk_rows,330,Rows in country crosswalk
+crosswalk_unmapped_keys,0,GBD keys without ISO3
+country_years_with_ict_row,6322,Unique ISO3-years with ICT row
+country_years_with_mobile,6182,Unique ISO3-years with mobile subscriptions
+country_years_with_internet,6077,Unique ISO3-years with internet users
+country_years_with_broadband,3617,Unique ISO3-years with fixed broadband
+country_years_with_gdp,6011,Unique ISO3-years with GDP

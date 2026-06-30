@@ -1,0 +1,7 @@
+outcome_family,cause_std,measure_std,rows,iso3_countries,gbd_location_keys,min_year,max_year,sex_categories,age_groups,rows_with_val,rows_with_upper,rows_with_lower,rows_with_ict_year,rows_with_mobile,pct_rows_with_mobile,rows_with_internet,pct_rows_with_internet,rows_with_broadband,pct_rows_with_broadband,rows_with_gdp,pct_rows_with_gdp
+placebo_candidate,schizophrenia,prevalence,235008,204,204,1990,2021,3,12,235008,235008,235008,227592,222552,94.7,218772,93.09,130212,55.41,216396,92.08
+placebo_candidate,unintentional_injuries,prevalence,235008,204,204,1990,2021,3,12,235008,235008,235008,227592,222552,94.7,218772,93.09,130212,55.41,216396,92.08
+primary_candidate,anxiety,prevalence,235008,204,204,1990,2021,3,12,235008,235008,235008,227592,222552,94.7,218772,93.09,130212,55.41,216396,92.08
+primary_candidate,depression,incidence,313344,204,204,1990,2021,3,16,313344,313344,313344,303456,296736,94.7,291696,93.09,173616,55.41,288528,92.08
+primary_candidate,depression,prevalence,313344,204,204,1990,2021,3,16,313344,313344,313344,303456,296736,94.7,291696,93.09,173616,55.41,288528,92.08
+secondary_candidate,self_harm,prevalence,235008,204,204,1990,2021,3,12,235008,235008,235008,227592,222552,94.7,218772,93.09,130212,55.41,216396,92.08

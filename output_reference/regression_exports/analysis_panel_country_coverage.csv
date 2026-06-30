@@ -1,0 +1,205 @@
+iso3,canonical_country,rows,gbd_locations,min_year,max_year,causes,measures,rows_with_ict_year,rows_with_mobile,rows_with_gdp
+AFG,Afghanistan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,5280
+ALB,Albania,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+DZA,Algeria,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ASM,American Samoa,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,6720,3600,0
+AND,Andorra,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+AGO,Angola,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ATG,Antigua and Barbuda,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6240,7680
+ARG,Argentina,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ARM,Armenia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+AUS,Australia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+AUT,Austria,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+AZE,Azerbaijan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BHS,Bahamas,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+BHR,Bahrain,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BGD,Bangladesh,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BRB,Barbados,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BLR,Belarus,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BEL,Belgium,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BLZ,Belize,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BEN,Benin,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BMU,Bermuda,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,7200,7680
+BTN,Bhutan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BOL,Bolivia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BIH,Bosnia and Herzegovina,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BWA,Botswana,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BRA,Brazil,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BRN,Brunei,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BGR,Bulgaria,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BFA,Burkina Faso,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+BDI,Burundi,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KHM,Cambodia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CMR,Cameroon,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CAN,Canada,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CPV,Cape Verde,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CAF,Central African Republic,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TCD,Chad,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CHL,Chile,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CHN,China,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+COL,Colombia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+COM,Comoros,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+COG,Congo,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+COK,Cook Islands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,0,0,0
+CRI,Costa Rica,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CIV,Cote d'Ivoire,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+HRV,Croatia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CUB,Cuba,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,0
+CYP,Cyprus,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CZE,Czechia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+COD,Democratic Republic of Congo,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6960,7680
+DNK,Denmark,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+DJI,Djibouti,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,2160
+DMA,Dominica,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+DOM,Dominican Republic,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TLS,East Timor,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,6240,4800,7680
+ECU,Ecuador,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+EGY,Egypt,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SLV,El Salvador,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GNQ,Equatorial Guinea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ERI,Eritrea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,0
+EST,Estonia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SWZ,Eswatini,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ETH,Ethiopia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+FJI,Fiji,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+FIN,Finland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+FRA,France,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GAB,Gabon,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GMB,Gambia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GEO,Georgia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+DEU,Germany,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GHA,Ghana,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GRC,Greece,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GRL,Greenland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+GRD,Grenada,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GUM,Guam,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,3600,0
+GTM,Guatemala,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GIN,Guinea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+GNB,Guinea-Bissau,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GUY,Guyana,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+HTI,Haiti,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+HND,Honduras,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+HUN,Hungary,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ISL,Iceland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+IND,India,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+IDN,Indonesia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+IRN,Iran,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+IRQ,Iraq,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+IRL,Ireland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ISR,Israel,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ITA,Italy,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+JAM,Jamaica,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+JPN,Japan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+JOR,Jordan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KAZ,Kazakhstan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KEN,Kenya,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KIR,Kiribati,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KWT,Kuwait,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KGZ,Kyrgyzstan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LAO,Laos,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LVA,Latvia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LBN,Lebanon,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LSO,Lesotho,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LBR,Liberia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+LBY,Libya,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,7440,7680
+LTU,Lithuania,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LUX,Luxembourg,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MDG,Madagascar,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MWI,Malawi,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MYS,Malaysia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MDV,Maldives,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MLI,Mali,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MLT,Malta,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MHL,Marshall Islands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,5280,7680
+MRT,Mauritania,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MUS,Mauritius,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MEX,Mexico,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+FSM,Micronesia (country),7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7200,7680
+MDA,Moldova,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MCO,Monaco,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,0
+MNG,Mongolia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MNE,Montenegro,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,4320,4320,6000
+MAR,Morocco,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MOZ,Mozambique,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MMR,Myanmar,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NAM,Namibia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NRU,Nauru,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,5040,7680
+NPL,Nepal,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NLD,Netherlands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NZL,New Zealand,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NIC,Nicaragua,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NER,Niger,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,7440,7680
+NGA,Nigeria,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+NIU,Niue,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,0,0,0
+PRK,North Korea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,7440,0
+MKD,North Macedonia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+MNP,Northern Mariana Islands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,6720,2400,0
+NOR,Norway,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+OMN,Oman,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PAK,Pakistan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PLW,Palau,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,5520,4080,7680
+PSE,Palestine,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6240,6720
+PAN,Panama,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PNG,Papua New Guinea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PRY,Paraguay,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PER,Peru,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PHL,Philippines,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+POL,Poland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PRT,Portugal,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+PRI,Puerto Rico,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+QAT,Qatar,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ROU,Romania,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+RUS,Russia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+RWA,Rwanda,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KNA,Saint Kitts and Nevis,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6480,7680
+LCA,Saint Lucia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6960,7680
+VCT,Saint Vincent and the Grenadines,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+WSM,Samoa,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6960,7680
+SMR,San Marino,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,6000
+STP,Sao Tome and Principe,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SAU,Saudi Arabia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SEN,Senegal,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SRB,Serbia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,4320,4320,6480
+SYC,Seychelles,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SLE,Sierra Leone,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,6960,7680
+SGP,Singapore,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SVK,Slovakia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SVN,Slovenia,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SLB,Solomon Islands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SOM,Somalia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7440
+ZAF,South Africa,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+KOR,South Korea,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SSD,South Sudan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,2880,2880,0
+ESP,Spain,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+LKA,Sri Lanka,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SDN,Sudan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SUR,Suriname,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SWE,Sweden,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+CHE,Switzerland,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+SYR,Syria,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TWN,Taiwan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,0,0,0
+TJK,Tajikistan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TZA,Tanzania,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+THA,Thailand,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TGO,Togo,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TKL,Tokelau,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,0,0,0
+TON,Tonga,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TTO,Trinidad and Tobago,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TUN,Tunisia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TUR,Turkey,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TKM,Turkmenistan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+TUV,Tuvalu,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7440,7680
+UGA,Uganda,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+UKR,Ukraine,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ARE,United Arab Emirates,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+GBR,United Kingdom,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+USA,United States,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+VIR,United States Virgin Islands,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7440,3120,4800
+URY,Uruguay,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+UZB,Uzbekistan,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+VUT,Vanuatu,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+VEN,Venezuela,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,0
+VNM,Vietnam,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+YEM,Yemen,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,0
+ZMB,Zambia,7680,1,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680
+ZWE,Zimbabwe,7680,2,1990,2021,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,7680,7680

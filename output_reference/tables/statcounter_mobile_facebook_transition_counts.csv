@@ -1,0 +1,13 @@
+mobile75_era,facebook_class_at_or_after_mobile75,n_countries,era_total,share_within_mobile75_era
+mobile75_2009_2012,facebook_centered,26,45,57.77777777777778
+mobile75_2009_2012,facebook_relevant,14,45,31.11111111111111
+mobile75_2009_2012,not_facebook_centered,5,45,11.11111111111111
+mobile75_2013_2016,facebook_centered,21,22,95.45454545454545
+mobile75_2013_2016,facebook_relevant,1,22,4.545454545454546
+mobile75_2017_or_later,facebook_centered,4,8,50.0
+mobile75_2017_or_later,facebook_relevant,1,8,12.5
+mobile75_2017_or_later,not_observed,3,8,37.5
+no_mobile75_by_2021,not_observed,34,34,100.0
+pre_statcounter_mobile75,facebook_centered,11,95,11.578947368421053
+pre_statcounter_mobile75,facebook_relevant,43,95,45.26315789473684
+pre_statcounter_mobile75,not_facebook_centered,41,95,43.1578947368421

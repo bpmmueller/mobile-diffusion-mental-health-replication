@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="86" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">StatCounter platform shares, country average</text>
+<text x="86" y="76" font-family="Arial, sans-serif" font-size="15" fill="#555555">Unweighted average across matched countries in the analysis panel</text>
+<line x1="86" y1="616.00" x2="1074" y2="616.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="621.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="86" y1="515.20" x2="1074" y2="515.20" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="520.20" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">20</text>
+<line x1="86" y1="414.40" x2="1074" y2="414.40" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="419.40" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">40</text>
+<line x1="86" y1="313.60" x2="1074" y2="313.60" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="318.60" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">60</text>
+<line x1="86" y1="212.80" x2="1074" y2="212.80" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="217.80" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">80</text>
+<line x1="86" y1="112.00" x2="1074" y2="112.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="117.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">100</text>
+<line x1="86.00" y1="112" x2="86.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="86.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2009</text>
+<line x1="184.80" y1="112" x2="184.80" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="184.80" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="382.40" y1="112" x2="382.40" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="382.40" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2012</text>
+<line x1="580.00" y1="112" x2="580.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="580.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2014</text>
+<line x1="777.60" y1="112" x2="777.60" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="777.60" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2016</text>
+<line x1="975.20" y1="112" x2="975.20" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="975.20" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2018</text>
+<line x1="1074.00" y1="112" x2="1074.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1074.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2019</text>
+<line x1="86" y1="616" x2="1074" y2="616" stroke="#333333" stroke-width="1.4"/>
+<line x1="86" y1="112" x2="86" y2="616" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="678" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,364.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Share of social-media referrals (%)</text>
+<polyline points="86.00,360.56 184.80,249.92 283.60,206.44 382.40,224.10 481.20,222.53 580.00,199.98 678.80,176.04 777.60,178.77 876.40,209.17 975.20,270.56 1074.00,272.15" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,577.62 184.80,576.11 283.60,583.87 382.40,580.16 481.20,595.31 580.00,607.91 678.80,614.72 777.60,613.08 876.40,600.54 975.20,563.21 1074.00,584.42" fill="none" stroke="#B64A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,573.18 184.80,592.83 283.60,599.41 382.40,589.02 481.20,578.06 580.00,589.86 678.80,593.13 777.60,595.74 876.40,589.85 975.20,587.74 1074.00,581.43" fill="none" stroke="#2F7F89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="777.60,613.94 876.40,611.87 975.20,606.60 1074.00,600.00" fill="none" stroke="#7B5F99" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="382.40,604.77 481.20,598.80 580.00,599.77 678.80,600.29 777.60,594.50 876.40,580.47 975.20,562.12 1074.00,547.47" fill="none" stroke="#A6782A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,598.79 184.80,609.58 283.60,611.88 382.40,609.81 481.20,610.51 580.00,611.83 678.80,612.22 777.60,613.30 876.40,613.26 975.20,613.97 1074.00,614.38" fill="none" stroke="#6A6A6A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="104" y1="94" x2="134" y2="94" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="142" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Facebook</text>
+<line x1="216" y1="94" x2="246" y2="94" stroke="#B64A4A" stroke-width="3" stroke-linecap="round"/>
+<text x="254" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">YouTube</text>
+<line x1="328" y1="94" x2="358" y2="94" stroke="#2F7F89" stroke-width="3" stroke-linecap="round"/>
+<text x="366" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Twitter/X</text>
+<line x1="440" y1="94" x2="470" y2="94" stroke="#7B5F99" stroke-width="3" stroke-linecap="round"/>
+<text x="478" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Instagram</text>
+<line x1="552" y1="94" x2="582" y2="94" stroke="#A6782A" stroke-width="3" stroke-linecap="round"/>
+<text x="590" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Pinterest</text>
+<line x1="104" y1="116" x2="134" y2="116" stroke="#6A6A6A" stroke-width="3" stroke-linecap="round"/>
+<text x="142" y="121" font-family="Arial, sans-serif" font-size="12" fill="#333333">Reddit</text>
+<text x="1074" y="680" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: StatCounter Global Stats. Referral/page-view shares; descriptive pilot.</text>
+</svg>

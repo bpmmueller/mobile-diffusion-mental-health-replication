@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="92" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Primary prevalence for ages 15-19 by sex</text>
+<text x="92" y="78" font-family="Arial, sans-serif" font-size="15" fill="#555555">Unweighted cross-country mean prevalence</text>
+<line x1="92" y1="636.00" x2="1078" y2="636.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="641.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="92" y1="532.40" x2="1078" y2="532.40" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="537.40" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">2</text>
+<line x1="92" y1="428.80" x2="1078" y2="428.80" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="433.80" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">4</text>
+<line x1="92" y1="325.20" x2="1078" y2="325.20" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="330.20" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">6</text>
+<line x1="92" y1="221.60" x2="1078" y2="221.60" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="226.60" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">8</text>
+<line x1="92" y1="118.00" x2="1078" y2="118.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="123.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">10</text>
+<line x1="92.00" y1="118" x2="92.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="92.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1990</text>
+<line x1="251.03" y1="118" x2="251.03" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="251.03" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1995</text>
+<line x1="410.06" y1="118" x2="410.06" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="410.06" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2000</text>
+<line x1="569.10" y1="118" x2="569.10" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="569.10" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2005</text>
+<line x1="728.13" y1="118" x2="728.13" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="728.13" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="887.16" y1="118" x2="887.16" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="887.16" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2015</text>
+<line x1="1046.19" y1="118" x2="1046.19" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1046.19" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2020</text>
+<line x1="1078.00" y1="118" x2="1078.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1078.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2021</text>
+<line x1="791.74" y1="118" x2="791.74" y2="636" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,5"/>
+<text x="799.74" y="136" font-family="Arial, sans-serif" font-size="12" fill="#555555">2012 reference</text>
+<line x1="92" y1="636" x2="1078" y2="636" stroke="#333333" stroke-width="1.4"/>
+<line x1="92" y1="118" x2="92" y2="636" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="698" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,377.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Percent of population</text>
+<polyline points="92.00,303.07 123.81,303.22 155.61,303.35 187.42,303.42 219.23,303.45 251.03,303.41 282.84,303.24 314.65,302.93 346.45,302.56 378.26,302.22 410.06,301.99 441.87,301.81 473.68,301.61 505.48,301.39 537.29,301.19 569.10,301.02 600.90,300.60 632.71,299.78 664.52,298.82 696.32,297.99 728.13,297.53 759.94,297.33 791.74,297.13 823.55,296.94 855.35,296.76 887.16,296.62 918.97,296.59 950.77,296.73 982.58,296.91 1014.39,297.06 1046.19,232.51 1078.00,206.51" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.00,426.75 123.81,426.76 155.61,426.77 187.42,426.76 219.23,426.74 251.03,426.70 282.84,426.65 314.65,426.60 346.45,426.52 378.26,426.42 410.06,426.30 441.87,426.02 473.68,425.57 505.48,425.03 537.29,424.53 569.10,424.16 600.90,423.78 632.71,423.17 664.52,422.50 696.32,421.89 728.13,421.47 759.94,421.21 791.74,420.97 823.55,420.73 855.35,420.50 887.16,420.24 918.97,419.94 950.77,419.61 982.58,419.33 1014.39,419.20 1046.19,380.18 1078.00,364.53" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8,5"/>
+<polyline points="92.00,429.32 123.81,429.51 155.61,429.69 187.42,429.84 219.23,429.96 251.03,430.03 282.84,429.98 314.65,429.83 346.45,429.67 378.26,429.61 410.06,429.72 441.87,429.97 473.68,430.25 505.48,430.57 537.29,430.94 569.10,431.37 600.90,432.11 632.71,433.19 664.52,434.36 696.32,435.36 728.13,435.90 759.94,436.02 791.74,435.95 823.55,435.75 855.35,435.50 887.16,435.26 918.97,435.03 950.77,434.81 982.58,434.64 1014.39,434.57 1046.19,392.90 1078.00,382.32" fill="none" stroke="#B64A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.00,506.69 123.81,506.78 155.61,506.84 187.42,506.87 219.23,506.89 251.03,506.89 282.84,506.79 314.65,506.57 346.45,506.32 378.26,506.12 410.06,506.05 441.87,506.05 473.68,506.02 505.48,505.99 537.29,506.01 569.10,506.12 600.90,506.46 632.71,506.98 664.52,507.55 696.32,508.01 728.13,508.20 759.94,508.10 791.74,507.83 823.55,507.47 855.35,507.12 887.16,506.85 918.97,506.59 950.77,506.26 982.58,505.94 1014.39,505.70 1046.19,481.29 1078.00,474.18" fill="none" stroke="#B64A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8,5"/>
+<line x1="798" y1="86" x2="830" y2="86" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="91" font-family="Arial, sans-serif" font-size="13" fill="#333333">Anxiety, female</text>
+<line x1="798" y1="110" x2="830" y2="110" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="8,5"/>
+<text x="840" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">Anxiety, male</text>
+<line x1="798" y1="134" x2="830" y2="134" stroke="#B64A4A" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="139" font-family="Arial, sans-serif" font-size="13" fill="#333333">Depression, female</text>
+<line x1="798" y1="158" x2="830" y2="158" stroke="#B64A4A" stroke-width="3" stroke-linecap="round" stroke-dasharray="8,5"/>
+<text x="840" y="163" font-family="Arial, sans-serif" font-size="13" fill="#333333">Depression, male</text>
+<text x="1078" y="700" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: GBD, ICT, and World Bank cleaned panel. Descriptive only.</text>
+</svg>

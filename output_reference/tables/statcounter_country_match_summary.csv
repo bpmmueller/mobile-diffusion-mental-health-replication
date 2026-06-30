@@ -1,0 +1,239 @@
+statcounter_country_raw,statcounter_country_key,iso3,canonical_country,country_match_method,country_matched,in_analysis_panel,n_years,n_month_numbers,n_year_months,n_platform_observations
+Anguilla,anguilla,,,unmatched,0,0,11,12,129,4013
+Antarctica,antarctica,,,unmatched,0,0,11,12,129,4013
+Aruba,aruba,,,unmatched,0,0,11,12,129,4013
+British Indian Ocean Territory,british_indian_ocean_territory,,,unmatched,0,0,11,12,129,4013
+Cayman Islands,cayman_islands,,,unmatched,0,0,11,12,129,4013
+Christmas Island,christmas_island,,,unmatched,0,0,11,12,129,4013
+French Guiana,french_guiana,,,unmatched,0,0,11,12,129,4013
+French Polynesia,french_polynesia,,,unmatched,0,0,11,12,129,4013
+Gibraltar,gibraltar,,,unmatched,0,0,11,12,129,4013
+Guadeloupe,guadeloupe,,,unmatched,0,0,11,12,129,4013
+Guernsey,guernsey,,,unmatched,0,0,11,12,129,4013
+Hong Kong,hong_kong,,,unmatched,0,0,11,12,129,4013
+Isle of Man,isle_of_man,,,unmatched,0,0,11,12,129,4013
+Jersey,jersey,,,unmatched,0,0,11,12,129,4013
+Liechtenstein,liechtenstein,,,unmatched,0,0,11,12,129,4013
+Martinique,martinique,,,unmatched,0,0,11,12,129,4013
+Mayotte,mayotte,,,unmatched,0,0,11,12,129,4013
+Montserrat,montserrat,,,unmatched,0,0,11,12,129,4013
+New Caledonia,new_caledonia,,,unmatched,0,0,11,12,129,4013
+Norfolk Island,norfolk_island,,,unmatched,0,0,11,12,129,4013
+Pitcairn,pitcairn,,,unmatched,0,0,11,12,129,4013
+Saint Pierre and Miquelon,saint_pierre_and_miquelon,,,unmatched,0,0,11,12,129,4013
+Turks and Caicos Islands,turks_and_caicos_islands,,,unmatched,0,0,11,12,129,4013
+Wallis and Futuna,wallis_and_futuna,,,unmatched,0,0,11,12,129,4013
+Afghanistan,afghanistan,AFG,Afghanistan,crosswalk_canonical_country,1,1,11,12,129,4013
+Albania,albania,ALB,Albania,crosswalk_canonical_country,1,1,11,12,129,4013
+Algeria,algeria,DZA,Algeria,crosswalk_canonical_country,1,1,11,12,129,4013
+American Samoa,american_samoa,ASM,American Samoa,crosswalk_canonical_country,1,1,11,12,129,4013
+Andorra,andorra,AND,Andorra,crosswalk_canonical_country,1,1,11,12,129,4013
+Angola,angola,AGO,Angola,crosswalk_canonical_country,1,1,11,12,129,4013
+Antigua and Barbuda,antigua_and_barbuda,ATG,Antigua and Barbuda,crosswalk_canonical_country,1,1,11,12,129,4013
+Argentina,argentina,ARG,Argentina,crosswalk_canonical_country,1,1,11,12,129,4013
+Armenia,armenia,ARM,Armenia,crosswalk_canonical_country,1,1,11,12,129,4013
+Australia,australia,AUS,Australia,crosswalk_canonical_country,1,1,11,12,129,4013
+Austria,austria,AUT,Austria,crosswalk_canonical_country,1,1,11,12,129,4013
+Azerbaijan,azerbaijan,AZE,Azerbaijan,crosswalk_canonical_country,1,1,11,12,129,4013
+Bahamas,bahamas,BHS,Bahamas,crosswalk_canonical_country,1,1,11,12,129,4013
+Bahrain,bahrain,BHR,Bahrain,crosswalk_canonical_country,1,1,11,12,129,4013
+Bangladesh,bangladesh,BGD,Bangladesh,crosswalk_canonical_country,1,1,11,12,129,4013
+Barbados,barbados,BRB,Barbados,crosswalk_canonical_country,1,1,11,12,129,4013
+Belarus,belarus,BLR,Belarus,crosswalk_canonical_country,1,1,11,12,129,4013
+Belgium,belgium,BEL,Belgium,crosswalk_canonical_country,1,1,11,12,129,4013
+Belize,belize,BLZ,Belize,crosswalk_canonical_country,1,1,11,12,129,4013
+Benin,benin,BEN,Benin,crosswalk_canonical_country,1,1,11,12,129,4013
+Bermuda,bermuda,BMU,Bermuda,crosswalk_canonical_country,1,1,11,12,129,4013
+Bhutan,bhutan,BTN,Bhutan,crosswalk_canonical_country,1,1,11,12,129,4013
+Bolivia,bolivia,BOL,Bolivia,manual_override,1,1,11,12,129,4013
+Bosnia and Herzegovina,bosnia_and_herzegovina,BIH,Bosnia and Herzegovina,crosswalk_canonical_country,1,1,11,12,129,4013
+Botswana,botswana,BWA,Botswana,crosswalk_canonical_country,1,1,11,12,129,4013
+Brazil,brazil,BRA,Brazil,crosswalk_canonical_country,1,1,11,12,129,4013
+Brunei Darussalam,brunei_darussalam,BRN,Brunei,manual_override,1,1,11,12,129,4013
+Bulgaria,bulgaria,BGR,Bulgaria,crosswalk_canonical_country,1,1,11,12,129,4013
+Burkina Faso,burkina_faso,BFA,Burkina Faso,crosswalk_canonical_country,1,1,11,12,129,4013
+Burundi,burundi,BDI,Burundi,crosswalk_canonical_country,1,1,11,12,129,4013
+Cambodia,cambodia,KHM,Cambodia,crosswalk_canonical_country,1,1,11,12,129,4013
+Cameroon,cameroon,CMR,Cameroon,crosswalk_canonical_country,1,1,11,12,129,4013
+Canada,canada,CAN,Canada,crosswalk_canonical_country,1,1,11,12,129,4013
+Cape Verde,cape_verde,CPV,Cape Verde,manual_override,1,1,11,12,129,4013
+Central African Republic,central_african_republic,CAF,Central African Republic,crosswalk_canonical_country,1,1,11,12,129,4013
+Chad,chad,TCD,Chad,crosswalk_canonical_country,1,1,11,12,129,4013
+Chile,chile,CHL,Chile,crosswalk_canonical_country,1,1,11,12,129,4013
+China,china,CHN,China,crosswalk_canonical_country,1,1,11,12,129,4013
+Colombia,colombia,COL,Colombia,crosswalk_canonical_country,1,1,11,12,129,4013
+Comoros,comoros,COM,Comoros,crosswalk_canonical_country,1,1,11,12,129,4013
+Congo,congo,COG,Congo,manual_override,1,1,11,12,129,4013
+Congo The Democratic Republic of,congo_the_democratic_republic_of,COD,Democratic Republic of the Congo,manual_override,1,1,11,12,129,4013
+Cook Islands,cook_islands,COK,Cook Islands,crosswalk_canonical_country,1,1,11,12,129,4013
+Costa Rica,costa_rica,CRI,Costa Rica,crosswalk_canonical_country,1,1,11,12,129,4013
+Cote d'Ivoire,cote_d_ivoire,CIV,Cote d'Ivoire,manual_override,1,1,11,12,129,4013
+Croatia,croatia,HRV,Croatia,crosswalk_canonical_country,1,1,11,12,129,4013
+Cuba,cuba,CUB,Cuba,crosswalk_canonical_country,1,1,11,12,129,4013
+Cyprus,cyprus,CYP,Cyprus,crosswalk_canonical_country,1,1,11,12,129,4013
+Czech Republic,czech_republic,CZE,Czechia,crosswalk_manual_country_name,1,1,11,12,129,4013
+Denmark,denmark,DNK,Denmark,crosswalk_canonical_country,1,1,11,12,129,4013
+Djibouti,djibouti,DJI,Djibouti,crosswalk_canonical_country,1,1,11,12,129,4013
+Dominica,dominica,DMA,Dominica,crosswalk_canonical_country,1,1,11,12,129,4013
+Dominican Republic,dominican_republic,DOM,Dominican Republic,crosswalk_canonical_country,1,1,11,12,129,4013
+Ecuador,ecuador,ECU,Ecuador,crosswalk_canonical_country,1,1,11,12,129,4013
+Egypt,egypt,EGY,Egypt,crosswalk_canonical_country,1,1,11,12,129,4013
+El Salvador,el_salvador,SLV,El Salvador,crosswalk_canonical_country,1,1,11,12,129,4013
+Equatorial Guinea,equatorial_guinea,GNQ,Equatorial Guinea,crosswalk_canonical_country,1,1,11,12,129,4013
+Eritrea,eritrea,ERI,Eritrea,crosswalk_canonical_country,1,1,11,12,129,4013
+Estonia,estonia,EST,Estonia,crosswalk_canonical_country,1,1,11,12,129,4013
+Ethiopia,ethiopia,ETH,Ethiopia,crosswalk_canonical_country,1,1,11,12,129,4013
+Fiji,fiji,FJI,Fiji,crosswalk_canonical_country,1,1,11,12,129,4013
+Finland,finland,FIN,Finland,crosswalk_canonical_country,1,1,11,12,129,4013
+France,france,FRA,France,crosswalk_canonical_country,1,1,11,12,129,4013
+Gabon,gabon,GAB,Gabon,crosswalk_canonical_country,1,1,11,12,129,4013
+Gambia,gambia,GMB,Gambia,crosswalk_canonical_country,1,1,11,12,129,4013
+Georgia,georgia,GEO,Georgia,crosswalk_canonical_country,1,1,11,12,129,4013
+Germany,germany,DEU,Germany,crosswalk_canonical_country,1,1,11,12,129,4013
+Ghana,ghana,GHA,Ghana,crosswalk_canonical_country,1,1,11,12,129,4013
+Greece,greece,GRC,Greece,crosswalk_canonical_country,1,1,11,12,129,4013
+Greenland,greenland,GRL,Greenland,crosswalk_canonical_country,1,1,11,12,129,4013
+Grenada,grenada,GRD,Grenada,crosswalk_canonical_country,1,1,11,12,129,4013
+Guam,guam,GUM,Guam,crosswalk_canonical_country,1,1,11,12,129,4013
+Guatemala,guatemala,GTM,Guatemala,crosswalk_canonical_country,1,1,11,12,129,4013
+Guinea,guinea,GIN,Guinea,crosswalk_canonical_country,1,1,11,12,129,4013
+Guinea-Bissau,guinea_bissau,GNB,Guinea-Bissau,crosswalk_canonical_country,1,1,11,12,129,4013
+Guyana,guyana,GUY,Guyana,crosswalk_canonical_country,1,1,11,12,129,4013
+Haiti,haiti,HTI,Haiti,crosswalk_canonical_country,1,1,11,12,129,4013
+Honduras,honduras,HND,Honduras,crosswalk_canonical_country,1,1,11,12,129,4013
+Hungary,hungary,HUN,Hungary,crosswalk_canonical_country,1,1,11,12,129,4013
+Iceland,iceland,ISL,Iceland,crosswalk_canonical_country,1,1,11,12,129,4013
+India,india,IND,India,crosswalk_canonical_country,1,1,11,12,129,4013
+Indonesia,indonesia,IDN,Indonesia,crosswalk_canonical_country,1,1,11,12,129,4013
+Iran Islamic Republic of,iran_islamic_republic_of,IRN,Iran,manual_override,1,1,11,12,129,4013
+Iraq,iraq,IRQ,Iraq,crosswalk_canonical_country,1,1,11,12,129,4013
+Ireland,ireland,IRL,Ireland,crosswalk_canonical_country,1,1,11,12,129,4013
+Israel,israel,ISR,Israel,crosswalk_canonical_country,1,1,11,12,129,4013
+Italy,italy,ITA,Italy,crosswalk_canonical_country,1,1,11,12,129,4013
+Jamaica,jamaica,JAM,Jamaica,crosswalk_canonical_country,1,1,11,12,129,4013
+Japan,japan,JPN,Japan,crosswalk_canonical_country,1,1,11,12,129,4013
+Jordan,jordan,JOR,Jordan,crosswalk_canonical_country,1,1,11,12,129,4013
+Kazakhstan,kazakhstan,KAZ,Kazakhstan,crosswalk_canonical_country,1,1,11,12,129,4013
+Kenya,kenya,KEN,Kenya,crosswalk_canonical_country,1,1,11,12,129,4013
+Kiribati,kiribati,KIR,Kiribati,crosswalk_canonical_country,1,1,11,12,129,4013
+Korea Democratic People's Republic of,korea_democratic_people_s_republic_of,PRK,North Korea,manual_override,1,1,11,12,129,4013
+Korea Republic of,korea_republic_of,KOR,South Korea,manual_override,1,1,11,12,129,4013
+Kuwait,kuwait,KWT,Kuwait,crosswalk_canonical_country,1,1,11,12,129,4013
+Kyrgyzstan,kyrgyzstan,KGZ,Kyrgyzstan,crosswalk_canonical_country,1,1,11,12,129,4013
+Lao People's Democratic Republic,lao_people_s_democratic_republic,LAO,Laos,manual_override,1,1,11,12,129,4013
+Latvia,latvia,LVA,Latvia,crosswalk_canonical_country,1,1,11,12,129,4013
+Lebanon,lebanon,LBN,Lebanon,crosswalk_canonical_country,1,1,11,12,129,4013
+Lesotho,lesotho,LSO,Lesotho,crosswalk_canonical_country,1,1,11,12,129,4013
+Liberia,liberia,LBR,Liberia,crosswalk_canonical_country,1,1,11,12,129,4013
+Libya,libya,LBY,Libya,crosswalk_canonical_country,1,1,11,12,129,4013
+Lithuania,lithuania,LTU,Lithuania,crosswalk_canonical_country,1,1,11,12,129,4013
+Luxembourg,luxembourg,LUX,Luxembourg,crosswalk_canonical_country,1,1,11,12,129,4013
+Macedonia,macedonia,MKD,North Macedonia,manual_override,1,1,11,12,129,4013
+Madagascar,madagascar,MDG,Madagascar,crosswalk_canonical_country,1,1,11,12,129,4013
+Malawi,malawi,MWI,Malawi,crosswalk_canonical_country,1,1,11,12,129,4013
+Malaysia,malaysia,MYS,Malaysia,crosswalk_canonical_country,1,1,11,12,129,4013
+Maldives,maldives,MDV,Maldives,crosswalk_canonical_country,1,1,11,12,129,4013
+Mali,mali,MLI,Mali,crosswalk_canonical_country,1,1,11,12,129,4013
+Malta,malta,MLT,Malta,crosswalk_canonical_country,1,1,11,12,129,4013
+Marshall Islands,marshall_islands,MHL,Marshall Islands,crosswalk_canonical_country,1,1,11,12,129,4013
+Mauritania,mauritania,MRT,Mauritania,crosswalk_canonical_country,1,1,11,12,129,4013
+Mauritius,mauritius,MUS,Mauritius,crosswalk_canonical_country,1,1,11,12,129,4013
+Mexico,mexico,MEX,Mexico,crosswalk_canonical_country,1,1,11,12,129,4013
+Micronesia Federated States of,micronesia_federated_states_of,FSM,Micronesia,manual_override,1,1,11,12,129,4013
+Moldova Republic of,moldova_republic_of,MDA,Moldova,manual_override,1,1,11,12,129,4013
+Monaco,monaco,MCO,Monaco,crosswalk_canonical_country,1,1,11,12,129,4013
+Mongolia,mongolia,MNG,Mongolia,crosswalk_canonical_country,1,1,11,12,129,4013
+Montenegro,montenegro,MNE,Montenegro,crosswalk_canonical_country,1,1,11,12,129,4013
+Morocco,morocco,MAR,Morocco,crosswalk_canonical_country,1,1,11,12,129,4013
+Mozambique,mozambique,MOZ,Mozambique,crosswalk_canonical_country,1,1,11,12,129,4013
+Myanmar,myanmar,MMR,Myanmar,crosswalk_canonical_country,1,1,11,12,129,4013
+Namibia,namibia,NAM,Namibia,crosswalk_canonical_country,1,1,11,12,129,4013
+Nauru,nauru,NRU,Nauru,crosswalk_canonical_country,1,1,11,12,129,4013
+Nepal,nepal,NPL,Nepal,crosswalk_canonical_country,1,1,11,12,129,4013
+Netherlands,netherlands,NLD,Netherlands,crosswalk_canonical_country,1,1,11,12,129,4013
+New Zealand,new_zealand,NZL,New Zealand,crosswalk_canonical_country,1,1,11,12,129,4013
+Nicaragua,nicaragua,NIC,Nicaragua,crosswalk_canonical_country,1,1,11,12,129,4013
+Niger,niger,NER,Niger,crosswalk_canonical_country,1,1,11,12,129,4013
+Nigeria,nigeria,NGA,Nigeria,crosswalk_canonical_country,1,1,11,12,129,4013
+Niue,niue,NIU,Niue,crosswalk_canonical_country,1,1,11,12,129,4013
+Northern Mariana Islands,northern_mariana_islands,MNP,Northern Mariana Islands,crosswalk_canonical_country,1,1,11,12,129,4013
+Norway,norway,NOR,Norway,crosswalk_canonical_country,1,1,11,12,129,4013
+Oman,oman,OMN,Oman,crosswalk_canonical_country,1,1,11,12,129,4013
+Pakistan,pakistan,PAK,Pakistan,crosswalk_canonical_country,1,1,11,12,129,4013
+Palau,palau,PLW,Palau,crosswalk_canonical_country,1,1,11,12,129,4013
+Palestinian Territory,palestinian_territory,PSE,Palestine,manual_override,1,1,11,12,129,4013
+Panama,panama,PAN,Panama,crosswalk_canonical_country,1,1,11,12,129,4013
+Papua New Guinea,papua_new_guinea,PNG,Papua New Guinea,crosswalk_canonical_country,1,1,11,12,129,4013
+Paraguay,paraguay,PRY,Paraguay,crosswalk_canonical_country,1,1,11,12,129,4013
+Peru,peru,PER,Peru,crosswalk_canonical_country,1,1,11,12,129,4013
+Philippines,philippines,PHL,Philippines,crosswalk_canonical_country,1,1,11,12,129,4013
+Poland,poland,POL,Poland,crosswalk_canonical_country,1,1,11,12,129,4013
+Portugal,portugal,PRT,Portugal,crosswalk_canonical_country,1,1,11,12,129,4013
+Puerto Rico,puerto_rico,PRI,Puerto Rico,crosswalk_canonical_country,1,1,11,12,129,4013
+Qatar,qatar,QAT,Qatar,crosswalk_canonical_country,1,1,11,12,129,4013
+Romania,romania,ROU,Romania,crosswalk_canonical_country,1,1,11,12,129,4013
+Russian Federation,russian_federation,RUS,Russia,manual_override,1,1,11,12,129,4013
+Rwanda,rwanda,RWA,Rwanda,crosswalk_canonical_country,1,1,11,12,129,4013
+Saint Kitts and Nevis,saint_kitts_and_nevis,KNA,Saint Kitts and Nevis,crosswalk_canonical_country,1,1,11,12,129,4013
+Saint Lucia,saint_lucia,LCA,Saint Lucia,crosswalk_canonical_country,1,1,11,12,129,4013
+Saint Vincent and the Grenadines,saint_vincent_and_the_grenadines,VCT,Saint Vincent and the Grenadines,crosswalk_canonical_country,1,1,11,12,129,4013
+Samoa,samoa,WSM,Samoa,crosswalk_canonical_country,1,1,11,12,129,4013
+San Marino,san_marino,SMR,San Marino,crosswalk_canonical_country,1,1,11,12,129,4013
+Sao Tome and Principe,sao_tome_and_principe,STP,Sao Tome and Principe,crosswalk_canonical_country,1,1,11,12,129,4013
+Saudi Arabia,saudi_arabia,SAU,Saudi Arabia,crosswalk_canonical_country,1,1,11,12,129,4013
+Senegal,senegal,SEN,Senegal,crosswalk_canonical_country,1,1,11,12,129,4013
+Serbia,serbia,SRB,Serbia,crosswalk_canonical_country,1,1,11,12,129,4013
+Seychelles,seychelles,SYC,Seychelles,crosswalk_canonical_country,1,1,11,12,129,4013
+Sierra Leone,sierra_leone,SLE,Sierra Leone,crosswalk_canonical_country,1,1,11,12,129,4013
+Singapore,singapore,SGP,Singapore,crosswalk_canonical_country,1,1,11,12,129,4013
+Slovakia,slovakia,SVK,Slovakia,crosswalk_canonical_country,1,1,11,12,129,4013
+Slovenia,slovenia,SVN,Slovenia,crosswalk_canonical_country,1,1,11,12,129,4013
+Solomon Islands,solomon_islands,SLB,Solomon Islands,crosswalk_canonical_country,1,1,11,12,129,4013
+Somalia,somalia,SOM,Somalia,crosswalk_canonical_country,1,1,11,12,129,4013
+South Africa,south_africa,ZAF,South Africa,crosswalk_canonical_country,1,1,11,12,129,4013
+Spain,spain,ESP,Spain,crosswalk_canonical_country,1,1,11,12,129,4013
+Sri Lanka,sri_lanka,LKA,Sri Lanka,crosswalk_canonical_country,1,1,11,12,129,4013
+Sudan,sudan,SDN,Sudan,crosswalk_canonical_country,1,1,11,12,129,4013
+Suriname,suriname,SUR,Suriname,crosswalk_canonical_country,1,1,11,12,129,4013
+Swaziland,swaziland,SWZ,Eswatini,manual_override,1,1,11,12,129,4013
+Sweden,sweden,SWE,Sweden,crosswalk_canonical_country,1,1,11,12,129,4013
+Switzerland,switzerland,CHE,Switzerland,crosswalk_canonical_country,1,1,11,12,129,4013
+Syrian Arab Republic,syrian_arab_republic,SYR,Syria,manual_override,1,1,11,12,129,4013
+Taiwan,taiwan,TWN,Taiwan,crosswalk_canonical_country,1,1,11,12,129,4013
+Tajikistan,tajikistan,TJK,Tajikistan,crosswalk_canonical_country,1,1,11,12,129,4013
+Tanzania United Republic of,tanzania_united_republic_of,TZA,Tanzania,manual_override,1,1,11,12,129,4013
+Thailand,thailand,THA,Thailand,crosswalk_canonical_country,1,1,11,12,129,4013
+Timor-Leste,timor_leste,TLS,East Timor,manual_override,1,1,11,12,129,4013
+Togo,togo,TGO,Togo,crosswalk_canonical_country,1,1,11,12,129,4013
+Tonga,tonga,TON,Tonga,crosswalk_canonical_country,1,1,11,12,129,4013
+Trinidad and Tobago,trinidad_and_tobago,TTO,Trinidad and Tobago,crosswalk_canonical_country,1,1,11,12,129,4013
+Tunisia,tunisia,TUN,Tunisia,crosswalk_canonical_country,1,1,11,12,129,4013
+Turkey,turkey,TUR,Turkey,crosswalk_canonical_country,1,1,11,12,129,4013
+Turkmenistan,turkmenistan,TKM,Turkmenistan,crosswalk_canonical_country,1,1,11,12,129,4013
+Tuvalu,tuvalu,TUV,Tuvalu,crosswalk_canonical_country,1,1,11,12,129,4013
+Uganda,uganda,UGA,Uganda,crosswalk_canonical_country,1,1,11,12,129,4013
+Ukraine,ukraine,UKR,Ukraine,crosswalk_canonical_country,1,1,11,12,129,4013
+United Arab Emirates,united_arab_emirates,ARE,United Arab Emirates,crosswalk_canonical_country,1,1,11,12,129,4013
+United Kingdom,united_kingdom,GBR,United Kingdom,crosswalk_canonical_country,1,1,11,12,129,4013
+United States,united_states,USA,United States,crosswalk_canonical_country,1,1,11,12,129,4013
+Uruguay,uruguay,URY,Uruguay,crosswalk_canonical_country,1,1,11,12,129,4013
+Uzbekistan,uzbekistan,UZB,Uzbekistan,crosswalk_canonical_country,1,1,11,12,129,4013
+Vanuatu,vanuatu,VUT,Vanuatu,crosswalk_canonical_country,1,1,11,12,129,4013
+Venezuela,venezuela,VEN,Venezuela,manual_override,1,1,11,12,129,4013
+Vietnam,vietnam,VNM,Vietnam,crosswalk_canonical_country,1,1,11,12,129,4013
+Virgin Island U.S.,virgin_island_u_s,VIR,United States Virgin Islands,manual_override,1,1,11,12,129,4013
+Yemen,yemen,YEM,Yemen,crosswalk_canonical_country,1,1,11,12,129,4013
+Zambia,zambia,ZMB,Zambia,crosswalk_canonical_country,1,1,11,12,129,4013
+Zimbabwe,zimbabwe,ZWE,Zimbabwe,crosswalk_canonical_country,1,1,11,12,129,4013
+Aland Islands,aland_islands,ALA,Aland Islands,manual_override,1,0,11,12,129,4013
+Bonaire Sint Eustatius and Saba,bonaire_sint_eustatius_and_saba,BES,"Bonaire, Sint Eustatius and Saba",manual_override,1,0,11,12,129,4013
+Curacao,curacao,CUW,Curacao,manual_override,1,0,11,12,129,4013
+Falkland Islands (Malvinas),falkland_islands_malvinas,FLK,Falkland Islands,manual_override,1,0,11,12,129,4013
+Faroe Islands,faroe_islands,FRO,Faroe Islands,manual_override,1,0,11,12,129,4013
+Holy See (Vatican City State),holy_see_vatican_city_state,VAT,Vatican City,manual_override,1,0,11,12,129,4013
+Macao,macao,MAC,Macao,manual_override,1,0,11,12,129,4013
+Reunion,reunion,REU,Reunion,manual_override,1,0,11,12,129,4013
+Saint Helena,saint_helena,SHN,Saint Helena,manual_override,1,0,11,12,129,4013
+Saint Martin Collectivity of,saint_martin_collectivity_of,MAF,Saint Martin,manual_override,1,0,11,12,129,4013
+Sint Maarten,sint_maarten,SXM,Sint Maarten,manual_override,1,0,11,12,129,4013
+Virgin Islands British,virgin_islands_british,VGB,British Virgin Islands,manual_override,1,0,11,12,129,4013

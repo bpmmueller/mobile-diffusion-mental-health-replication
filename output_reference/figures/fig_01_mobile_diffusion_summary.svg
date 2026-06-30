@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="92" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Mobile cellular subscriptions per 100 people</text>
+<text x="92" y="78" font-family="Arial, sans-serif" font-size="15" fill="#555555">Unweighted cross-country distribution, 1990-2021</text>
+<line x1="92" y1="636.00" x2="1078" y2="636.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="641.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="92" y1="506.50" x2="1078" y2="506.50" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="511.50" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">50</text>
+<line x1="92" y1="377.00" x2="1078" y2="377.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="382.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">100</text>
+<line x1="92" y1="247.50" x2="1078" y2="247.50" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="252.50" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">150</text>
+<line x1="92" y1="118.00" x2="1078" y2="118.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="80" y="123.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">200</text>
+<line x1="92.00" y1="118" x2="92.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="92.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1990</text>
+<line x1="251.03" y1="118" x2="251.03" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="251.03" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">1995</text>
+<line x1="410.06" y1="118" x2="410.06" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="410.06" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2000</text>
+<line x1="569.10" y1="118" x2="569.10" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="569.10" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2005</text>
+<line x1="728.13" y1="118" x2="728.13" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="728.13" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="887.16" y1="118" x2="887.16" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="887.16" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2015</text>
+<line x1="1046.19" y1="118" x2="1046.19" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1046.19" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2020</text>
+<line x1="1078.00" y1="118" x2="1078.00" y2="636" stroke="#F1F1F1" stroke-width="1"/>
+<text x="1078.00" y="664" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2021</text>
+<line x1="791.74" y1="118" x2="791.74" y2="636" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,5"/>
+<text x="799.74" y="136" font-family="Arial, sans-serif" font-size="12" fill="#555555">2012 reference</text>
+<line x1="92" y1="636" x2="1078" y2="636" stroke="#333333" stroke-width="1.4"/>
+<line x1="92" y1="118" x2="92" y2="636" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="698" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,377.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Subscriptions per 100 people</text>
+<polygon points="92.00,636.00 123.81,636.00 155.61,636.00 187.42,636.00 219.23,636.00 251.03,636.00 282.84,636.00 314.65,636.00 346.45,635.97 378.26,635.94 410.06,635.84 441.87,635.49 473.68,635.00 505.48,633.51 537.29,631.02 569.10,628.51 600.90,622.00 632.71,609.48 664.52,596.15 696.32,584.38 728.13,564.06 759.94,551.91 791.74,540.52 823.55,524.04 855.35,507.09 887.16,503.86 918.97,494.51 950.77,508.60 982.58,482.83 1014.39,505.47 1046.19,496.27 1078.00,489.70 1078.00,253.40 1046.19,265.02 1014.39,266.11 982.58,271.63 950.77,258.31 918.97,257.77 887.16,254.37 855.35,252.98 823.55,250.11 791.74,256.34 759.94,269.16 728.13,286.73 696.32,290.63 664.52,301.08 632.71,329.45 600.90,361.61 569.10,382.97 537.29,404.43 505.48,428.68 473.68,443.68 441.87,458.65 410.06,494.76 378.26,541.13 346.45,576.31 314.65,597.51 282.84,611.81 251.03,618.14 219.23,625.69 187.42,629.20 155.61,631.83 123.81,633.30 92.00,634.17" fill="#B7CDE5" opacity="0.42" stroke="none"/>
+<polyline points="92.00,635.33 123.81,635.02 155.61,634.64 187.42,634.00 219.23,632.82 251.03,630.94 282.84,628.34 314.65,624.58 346.45,618.89 378.26,609.48 410.06,596.65 441.87,584.34 473.68,573.40 505.48,560.45 537.29,544.14 569.10,523.99 600.90,499.32 632.71,472.91 664.52,447.94 696.32,429.11 728.13,412.40 759.94,396.74 791.74,386.11 823.55,376.83 855.35,372.21 887.16,368.37 918.97,365.84 950.77,365.66 982.58,360.71 1014.39,363.44 1046.19,364.30 1078.00,357.24" fill="none" stroke="#2F5D8C" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.00,636.00 123.81,636.00 155.61,636.00 187.42,635.97 219.23,635.89 251.03,635.72 282.84,635.25 314.65,634.39 346.45,633.56 378.26,631.49 410.06,624.85 441.87,615.57 473.68,606.57 505.48,589.73 537.29,571.32 569.10,546.27 600.90,507.52 632.71,476.83 664.52,447.62 696.32,416.82 728.13,396.65 759.94,383.57 791.74,367.34 823.55,360.44 855.35,358.63 887.16,355.45 918.97,355.98 950.77,355.20 982.58,351.70 1014.39,356.04 1046.19,359.33 1078.00,348.27" fill="none" stroke="#B64A4A" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="798" y1="86" x2="830" y2="86" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="91" font-family="Arial, sans-serif" font-size="13" fill="#333333">Mean</text>
+<line x1="798" y1="110" x2="830" y2="110" stroke="#B64A4A" stroke-width="3" stroke-linecap="round"/>
+<text x="840" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">Median</text>
+<text x="1078" y="700" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: GBD, ICT, and World Bank cleaned panel. Descriptive only.</text>
+</svg>

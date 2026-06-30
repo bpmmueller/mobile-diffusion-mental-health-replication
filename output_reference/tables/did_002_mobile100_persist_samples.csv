@@ -1,0 +1,5 @@
+spec_id,outcome,measure,age_group,sex,window,year_min,year_max,candidate_obs,candidate_countries,missing_outcome_obs,missing_gdp_obs,missing_treatment_obs,analysis_obs,analysis_countries,n_treated_countries,n_never_or_after_2019,n_no_preperiod_countries,n_cohort_2006_2009,n_cohort_2010_2012,n_cohort_2013_2019,csdid_return_code
+DID_002_anxiety_m100_persist_2005_2019,anxiety,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,218,285,2557,171,112,59,19,48,35,29,0
+DID_002_depression_m100_persist_2005_2019,depression,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,218,285,2557,171,112,59,19,48,35,29,0
+DID_002_schizophrenia_m100_persist_2005_2019,schizophrenia,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,218,285,2557,171,112,59,19,48,35,29,0
+DID_002_unintentional_injuries_m100_persist_2005_2019,unintentional_injuries,prevalence,all_ages,both,era_2005_2019,2005,2019,3060,204,0,218,285,2557,171,112,59,19,48,35,29,0

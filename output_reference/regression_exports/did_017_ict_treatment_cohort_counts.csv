@@ -1,0 +1,76 @@
+exposure,exposure_var,exposure_label,threshold,threshold_label,g_persist_period,timing_status,n_countries
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,0,never_or_no_clean_post,93
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,,no_clean_preperiod,4
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2002,treated_clean_period,10
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2004,treated_clean_period,17
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2006,treated_clean_period,17
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2008,treated_clean_period,23
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2010,treated_clean_period,14
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2012,treated_clean_period,8
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2014,treated_clean_period,9
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2016,treated_clean_period,6
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,2018,treated_clean_period,3
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,0,never_or_no_clean_post,111
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,,no_clean_preperiod,1
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2002,treated_clean_period,2
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2004,treated_clean_period,17
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2006,treated_clean_period,16
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2008,treated_clean_period,12
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2010,treated_clean_period,14
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2012,treated_clean_period,11
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2014,treated_clean_period,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2016,treated_clean_period,6
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,2018,treated_clean_period,9
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,0,never_or_no_clean_post,140
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2002,treated_clean_period,1
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2004,treated_clean_period,1
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2006,treated_clean_period,16
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2008,treated_clean_period,11
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2010,treated_clean_period,11
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2012,treated_clean_period,4
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2014,treated_clean_period,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2016,treated_clean_period,4
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,2018,treated_clean_period,11
+internet,internet_users_pct,Individuals using Internet (% population),25,25,0,never_or_no_clean_post,47
+internet,internet_users_pct,Individuals using Internet (% population),25,25,,no_clean_preperiod,30
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2002,treated_clean_period,6
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2004,treated_clean_period,14
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2006,treated_clean_period,17
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2008,treated_clean_period,13
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2010,treated_clean_period,25
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2012,treated_clean_period,9
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2014,treated_clean_period,10
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2016,treated_clean_period,15
+internet,internet_users_pct,Individuals using Internet (% population),25,25,2018,treated_clean_period,18
+internet,internet_users_pct,Individuals using Internet (% population),50,50,0,never_or_no_clean_post,87
+internet,internet_users_pct,Individuals using Internet (% population),50,50,,no_clean_preperiod,7
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2002,treated_clean_period,7
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2004,treated_clean_period,10
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2006,treated_clean_period,8
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2008,treated_clean_period,9
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2010,treated_clean_period,10
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2012,treated_clean_period,17
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2014,treated_clean_period,17
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2016,treated_clean_period,17
+internet,internet_users_pct,Individuals using Internet (% population),50,50,2018,treated_clean_period,15
+internet,internet_users_pct,Individuals using Internet (% population),75,75,0,never_or_no_clean_post,147
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2002,treated_clean_period,1
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2004,treated_clean_period,3
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2006,treated_clean_period,4
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2008,treated_clean_period,6
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2010,treated_clean_period,7
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2012,treated_clean_period,5
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2014,treated_clean_period,8
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2016,treated_clean_period,12
+internet,internet_users_pct,Individuals using Internet (% population),75,75,2018,treated_clean_period,11
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,0,never_or_no_clean_post,43
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,,no_clean_preperiod,12
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2002,treated_clean_period,8
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2004,treated_clean_period,13
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2006,treated_clean_period,30
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2008,treated_clean_period,29
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2010,treated_clean_period,24
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2012,treated_clean_period,19
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2014,treated_clean_period,9
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2016,treated_clean_period,11
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,2018,treated_clean_period,6

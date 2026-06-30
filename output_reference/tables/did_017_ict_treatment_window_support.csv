@@ -1,0 +1,15 @@
+exposure,exposure_var,exposure_label,threshold,threshold_label,window,year_min,year_max,n_countries,n_treated_in_window,n_control_by_window_end,n_no_clean_preperiod,n_not_yet_at_window_start,n_treated_with_3pre,n_treated_with_5pre,n_treated_with_3post,n_treated_with_5post,n_treated_with_3pre_3post,n_treated_with_5pre_5post,n_g2012_countries
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,204,107,93,4,204,97,80,104,98,94,71,8
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,204,80,93,4,177,63,40,77,71,60,31,8
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,204,92,111,1,204,90,73,83,77,81,58,11
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,204,73,111,1,185,57,45,64,58,48,30,11
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,204,64,140,0,204,63,62,53,49,52,47,4
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,204,62,140,0,202,46,35,51,47,35,20,4
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,204,127,47,30,204,121,107,109,94,103,74,9
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,204,107,47,30,184,90,77,89,74,72,44,9
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,204,110,87,7,204,103,93,95,78,88,61,17
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,204,93,87,7,187,85,76,78,61,70,44,17
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,204,57,147,0,204,56,53,46,34,45,30,5
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,204,53,147,0,200,49,43,42,30,38,20,5
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,204,149,43,12,204,141,128,143,132,135,111,19
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,204,128,43,12,183,98,69,122,111,92,52,19

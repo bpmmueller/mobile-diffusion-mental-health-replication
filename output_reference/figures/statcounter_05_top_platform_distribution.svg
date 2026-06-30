@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="86" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222">Leading social-media referral platform by country</text>
+<text x="86" y="76" font-family="Arial, sans-serif" font-size="15" fill="#555555">Share of matched countries where each platform is the annual leader</text>
+<line x1="86" y1="616.00" x2="1074" y2="616.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="621.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">0</text>
+<line x1="86" y1="515.20" x2="1074" y2="515.20" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="520.20" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">20</text>
+<line x1="86" y1="414.40" x2="1074" y2="414.40" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="419.40" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">40</text>
+<line x1="86" y1="313.60" x2="1074" y2="313.60" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="318.60" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">60</text>
+<line x1="86" y1="212.80" x2="1074" y2="212.80" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="217.80" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">80</text>
+<line x1="86" y1="112.00" x2="1074" y2="112.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="74" y="117.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#555555">100</text>
+<line x1="86.00" y1="112" x2="86.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="86.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2009</text>
+<line x1="184.80" y1="112" x2="184.80" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="184.80" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2010</text>
+<line x1="382.40" y1="112" x2="382.40" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="382.40" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2012</text>
+<line x1="580.00" y1="112" x2="580.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="580.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2014</text>
+<line x1="777.60" y1="112" x2="777.60" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="777.60" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2016</text>
+<line x1="975.20" y1="112" x2="975.20" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="975.20" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2018</text>
+<line x1="1074.00" y1="112" x2="1074.00" y2="616" stroke="#F2F2F2" stroke-width="1"/>
+<text x="1074.00" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555555">2019</text>
+<line x1="86" y1="616" x2="1074" y2="616" stroke="#333333" stroke-width="1.4"/>
+<line x1="86" y1="112" x2="86" y2="616" stroke="#333333" stroke-width="1.4"/>
+<text x="560.00" y="678" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Year</text>
+<text transform="translate(24,364.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333">Countries (%)</text>
+<polyline points="86.00,196.83 184.80,126.97 283.60,116.99 382.40,124.48 481.20,129.47 580.00,114.50 678.80,116.99 777.60,114.50 876.40,119.49 975.20,141.94 1074.00,141.94" fill="none" stroke="#2F5D8C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,608.51 184.80,613.50 481.20,611.01 876.40,611.01 975.20,611.01 1074.00,611.01" fill="none" stroke="#2F7F89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,608.51 184.80,613.50 975.20,601.03 1074.00,611.01" fill="none" stroke="#B64A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,603.52 184.80,613.50" fill="none" stroke="#A6782A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,591.05 184.80,613.50 283.60,613.50" fill="none" stroke="#3E7A58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.00,583.56 184.80,611.01 283.60,613.50 382.40,603.52 481.20,603.52 580.00,613.50 678.80,611.01 777.60,613.50 876.40,616.00 975.20,608.51 1074.00,613.50" fill="none" stroke="#7A7A7A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,5"/>
+<line x1="104" y1="94" x2="134" y2="94" stroke="#2F5D8C" stroke-width="3" stroke-linecap="round"/>
+<text x="142" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Facebook</text>
+<line x1="254" y1="94" x2="284" y2="94" stroke="#2F7F89" stroke-width="3" stroke-linecap="round"/>
+<text x="292" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Twitter/X</text>
+<line x1="404" y1="94" x2="434" y2="94" stroke="#B64A4A" stroke-width="3" stroke-linecap="round"/>
+<text x="442" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">YouTube</text>
+<line x1="554" y1="94" x2="584" y2="94" stroke="#A6782A" stroke-width="3" stroke-linecap="round"/>
+<text x="592" y="99" font-family="Arial, sans-serif" font-size="12" fill="#333333">Orkut</text>
+<line x1="104" y1="116" x2="134" y2="116" stroke="#3E7A58" stroke-width="3" stroke-linecap="round"/>
+<text x="142" y="121" font-family="Arial, sans-serif" font-size="12" fill="#333333">StumbleUpon</text>
+<line x1="254" y1="116" x2="284" y2="116" stroke="#7A7A7A" stroke-width="3" stroke-linecap="round" stroke-dasharray="5,5"/>
+<text x="292" y="121" font-family="Arial, sans-serif" font-size="12" fill="#333333">Other</text>
+<text x="1074" y="680" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#777777">Source: StatCounter Global Stats. Referral/page-view shares; descriptive audit.</text>
+</svg>

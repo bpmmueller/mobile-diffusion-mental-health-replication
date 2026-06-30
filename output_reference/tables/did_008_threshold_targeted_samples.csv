@@ -1,0 +1,13 @@
+spec_id,threshold,age_group,age_start,age_end,sex,candidate_obs,candidate_countries,incomplete_outcome_pair_obs,incomplete_gdp_pair_obs,mixed_transition_pair_obs,missing_treatment_obs,analysis_obs,analysis_countries,n_treated_countries,n_controls,n_no_clean_pre_countries,n_eff_first_att,csdid_return_code
+DID_008_m50_female_depression_20_24_biennial,50,20_24,20,24,female,2040,204,0,148,76,290,1534,161,147,14,29,81,0
+DID_008_m50_female_depression_25_29_biennial,50,25_29,25,29,female,2040,204,0,148,76,290,1534,161,147,14,29,81,0
+DID_008_m50_female_depression_30_34_biennial,50,30_34,30,34,female,2040,204,0,148,76,290,1534,161,147,14,29,81,0
+DID_008_m50_female_depression_35_39_biennial,50,35_39,35,39,female,2040,204,0,148,76,290,1534,161,147,14,29,81,0
+DID_008_m75_female_depression_20_24_biennial,75,20_24,20,24,female,2040,204,0,148,89,120,1695,178,147,31,12,73,0
+DID_008_m75_female_depression_25_29_biennial,75,25_29,25,29,female,2040,204,0,148,89,120,1695,178,147,31,12,73,0
+DID_008_m75_female_depression_30_34_biennial,75,30_34,30,34,female,2040,204,0,148,89,120,1695,178,147,31,12,73,0
+DID_008_m75_female_depression_35_39_biennial,75,35_39,35,39,female,2040,204,0,148,89,120,1695,178,147,31,12,73,0
+DID_008_m100_female_depression_20_24_biennial,100,20_24,20,24,female,2040,204,0,148,68,0,1824,190,128,62,0,63,0
+DID_008_m100_female_depression_25_29_biennial,100,25_29,25,29,female,2040,204,0,148,68,0,1824,190,128,62,0,63,0
+DID_008_m100_female_depression_30_34_biennial,100,30_34,30,34,female,2040,204,0,148,68,0,1824,190,128,62,0,63,0
+DID_008_m100_female_depression_35_39_biennial,100,35_39,35,39,female,2040,204,0,148,68,0,1824,190,128,62,0,63,0

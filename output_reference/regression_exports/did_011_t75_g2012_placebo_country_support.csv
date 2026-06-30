@@ -1,0 +1,109 @@
+age_std,cause_std,iso3,canonical_country,age_start,age_end,first_treat_second_year,g_persist_period,first_persist_year,has_pre_g,has_post_g,first_att_support,context_risk_drop,context_flag,context_note,retained_after_joint_drop
+25_29,schizophrenia,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,schizophrenia,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+25_29,schizophrenia,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,schizophrenia,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,schizophrenia,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,schizophrenia,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+25_29,schizophrenia,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+25_29,schizophrenia,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,schizophrenia,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,schizophrenia,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+30_34,schizophrenia,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,schizophrenia,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,schizophrenia,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,schizophrenia,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,schizophrenia,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,schizophrenia,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,schizophrenia,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,schizophrenia,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+35_39,schizophrenia,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,schizophrenia,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,schizophrenia,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,schizophrenia,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,schizophrenia,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,schizophrenia,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+25_29,unintentional_injuries,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+25_29,unintentional_injuries,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+25_29,unintentional_injuries,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,unintentional_injuries,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,unintentional_injuries,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+25_29,unintentional_injuries,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+25_29,unintentional_injuries,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+25_29,unintentional_injuries,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,unintentional_injuries,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+30_34,unintentional_injuries,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+30_34,unintentional_injuries,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,unintentional_injuries,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,unintentional_injuries,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+30_34,unintentional_injuries,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,unintentional_injuries,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+30_34,unintentional_injuries,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,unintentional_injuries,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+35_39,unintentional_injuries,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+35_39,unintentional_injuries,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,unintentional_injuries,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,unintentional_injuries,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+35_39,unintentional_injuries,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,unintentional_injuries,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+35_39,unintentional_injuries,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0

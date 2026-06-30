@@ -1,0 +1,22 @@
+exposure,exposure_var,exposure_label,threshold,threshold_label,age_std,age_start,age_end,n_sample_countries,n_g2012_countries,n_eff_g2012_countries
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,25_29,25,29,187,8,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,30_34,30,34,187,8,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,35_39,35,39,187,8,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,25_29,25,29,189,11,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,30_34,30,34,189,11,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,35_39,35,39,189,11,5
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,25_29,25,29,190,4,0
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,30_34,30,34,190,4,0
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,35_39,35,39,190,4,0
+internet,internet_users_pct,Individuals using Internet (% population),25,25,25_29,25,29,162,9,3
+internet,internet_users_pct,Individuals using Internet (% population),25,25,30_34,30,34,162,9,3
+internet,internet_users_pct,Individuals using Internet (% population),25,25,35_39,35,39,162,9,3
+internet,internet_users_pct,Individuals using Internet (% population),50,50,25_29,25,29,183,17,6
+internet,internet_users_pct,Individuals using Internet (% population),50,50,30_34,30,34,183,17,6
+internet,internet_users_pct,Individuals using Internet (% population),50,50,35_39,35,39,183,17,6
+internet,internet_users_pct,Individuals using Internet (% population),75,75,25_29,25,29,190,5,2
+internet,internet_users_pct,Individuals using Internet (% population),75,75,30_34,30,34,190,5,2
+internet,internet_users_pct,Individuals using Internet (% population),75,75,35_39,35,39,190,5,2
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,25_29,25,29,178,19,7
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,30_34,30,34,178,19,7
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,35_39,35,39,178,19,7

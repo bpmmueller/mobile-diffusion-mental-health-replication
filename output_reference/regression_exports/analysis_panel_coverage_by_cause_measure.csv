@@ -1,0 +1,7 @@
+cause_std,measure_std,rows,iso3_countries,gbd_locations,min_year,max_year,rows_with_ict_year,rows_with_mobile,rows_with_internet,rows_with_broadband,rows_with_gdp
+anxiety,prevalence,235008,204,204,1990,2021,227592,222552,218772,130212,216396
+depression,incidence,313344,204,204,1990,2021,303456,296736,291696,173616,288528
+depression,prevalence,313344,204,204,1990,2021,303456,296736,291696,173616,288528
+schizophrenia,prevalence,235008,204,204,1990,2021,227592,222552,218772,130212,216396
+self_harm,prevalence,235008,204,204,1990,2021,227592,222552,218772,130212,216396
+unintentional_injuries,prevalence,235008,204,204,1990,2021,227592,222552,218772,130212,216396

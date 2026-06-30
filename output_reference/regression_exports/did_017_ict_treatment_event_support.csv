@@ -1,0 +1,295 @@
+exposure,exposure_var,exposure_label,threshold,threshold_label,window,year_min,year_max,event_time,n_country_years,n_countries,n_usable_country_years
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-10,40,40,23
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-9,40,40,29
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-8,63,63,39
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-7,63,63,46
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-6,80,80,53
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-5,80,80,64
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-4,97,97,78
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-3,97,97,88
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-2,107,107,100
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,-1,107,107,106
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,0,107,107,106
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,1,107,107,106
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,2,104,104,103
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,3,104,104,100
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,4,98,98,93
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,5,98,98,94
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,6,89,89,85
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,7,89,89,86
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,8,81,81,78
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,9,81,81,79
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2000_2019,2000,2019,10,67,67,65
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-10,9,9,9
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-9,18,18,17
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-8,18,18,17
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-7,26,26,25
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-6,26,26,22
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-5,40,40,37
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-4,40,40,37
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-3,63,63,61
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-2,63,63,59
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,-1,80,80,79
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,0,80,80,79
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,1,97,97,96
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,2,94,94,93
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,3,104,104,100
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,4,98,98,93
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,5,98,98,94
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,6,89,89,85
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,7,89,89,86
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,8,81,81,78
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,9,81,81,79
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,5,5,era_2005_2019,2005,2019,10,67,67,65
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-10,45,45,31
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-9,45,45,33
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-8,57,57,41
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-7,57,57,46
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-6,73,73,57
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-5,73,73,66
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-4,90,90,83
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-3,90,90,86
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-2,92,92,87
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,-1,92,92,90
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,0,92,92,91
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,1,92,92,91
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,2,83,83,82
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,3,83,83,82
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,4,77,77,76
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,5,77,77,75
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,6,72,72,69
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,7,72,72,71
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,8,61,61,60
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,9,61,61,60
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2000_2019,2000,2019,10,47,47,45
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-10,15,15,14
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-9,20,20,20
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-8,20,20,20
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-7,31,31,30
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-6,31,31,30
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-5,45,45,44
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-4,45,45,43
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-3,57,57,55
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-2,57,57,55
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,-1,73,73,72
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,0,73,73,73
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,1,90,90,90
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,2,81,81,81
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,3,83,83,82
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,4,77,77,76
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,5,77,77,75
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,6,72,72,69
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,7,72,72,71
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,8,61,61,60
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,9,61,61,60
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,10,10,era_2005_2019,2005,2019,10,47,47,45
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-10,35,35,28
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-9,35,35,32
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-8,46,46,38
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-7,46,46,43
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-6,62,62,58
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-5,62,62,61
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-4,63,63,61
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-3,63,63,60
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-2,64,64,61
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,-1,64,64,62
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,0,64,64,63
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,1,64,64,63
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,2,53,53,52
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,3,53,53,52
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,4,49,49,48
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,5,49,49,47
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,6,44,44,42
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,7,44,44,43
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,8,40,40,38
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,9,40,40,39
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2000_2019,2000,2019,10,29,29,28
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-10,15,15,15
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-9,20,20,20
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-8,20,20,20
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-7,24,24,24
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-6,24,24,24
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-5,35,35,35
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-4,35,35,35
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-3,46,46,45
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-2,46,46,45
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,-1,62,62,61
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,0,62,62,62
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,1,63,63,62
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,2,52,52,51
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,3,53,53,52
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,4,49,49,48
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,5,49,49,47
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,6,44,44,42
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,7,44,44,43
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,8,40,40,38
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,9,40,40,39
+broadband,fixed_broadband_subs_per100,Fixed broadband subscriptions per 100 people,20,20,era_2005_2019,2005,2019,10,29,29,28
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-10,77,77,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-9,77,77,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-8,90,90,86
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-7,90,90,83
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-6,107,107,100
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-5,107,107,100
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-4,121,121,116
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-3,121,121,116
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-2,127,127,123
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,-1,127,127,123
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,0,127,127,125
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,1,127,127,125
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,2,109,109,104
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,3,109,109,104
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,4,94,94,92
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,5,94,94,92
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,6,84,84,83
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,7,84,84,83
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,8,75,75,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,9,75,75,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2000_2019,2000,2019,10,50,50,49
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-10,33,33,31
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-9,43,43,40
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-8,43,43,40
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-7,52,52,49
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-6,52,52,49
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-5,77,77,73
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-4,77,77,75
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-3,90,90,88
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-2,90,90,88
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,-1,107,107,105
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,0,107,107,105
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,1,121,121,119
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,2,103,103,98
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,3,109,109,104
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,4,94,94,92
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,5,94,94,92
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,6,84,84,83
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,7,84,84,83
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,8,75,75,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,9,75,75,74
+internet,internet_users_pct,Individuals using Internet (% population),25,25,era_2005_2019,2005,2019,10,50,50,49
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-10,76,76,70
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-9,76,76,69
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-8,85,85,80
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-7,85,85,80
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-6,93,93,89
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-5,93,93,89
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-4,103,103,98
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-3,103,103,98
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-2,110,110,105
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,-1,110,110,106
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,0,110,110,106
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,1,110,110,106
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,2,95,95,92
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,3,95,95,92
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,4,78,78,73
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,5,78,78,74
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,6,61,61,59
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,7,61,61,59
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,8,44,44,42
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,9,44,44,42
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2000_2019,2000,2019,10,34,34,32
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-10,32,32,30
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-9,49,49,45
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-8,49,49,46
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-7,66,66,63
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-6,66,66,63
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-5,76,76,72
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-4,76,76,73
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-3,85,85,82
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-2,85,85,82
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,-1,93,93,90
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,0,93,93,90
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,1,103,103,99
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,2,88,88,85
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,3,95,95,92
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,4,78,78,73
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,5,78,78,74
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,6,61,61,59
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,7,61,61,59
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,8,44,44,42
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,9,44,44,42
+internet,internet_users_pct,Individuals using Internet (% population),50,50,era_2005_2019,2005,2019,10,34,34,32
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-10,43,43,40
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-9,43,43,40
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-8,49,49,46
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-7,49,49,46
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-6,53,53,50
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-5,53,53,51
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-4,56,56,54
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-3,56,56,54
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-2,57,57,55
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,-1,57,57,55
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,0,57,57,55
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,1,57,57,55
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,2,46,46,44
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,3,46,46,44
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,4,34,34,33
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,5,34,34,33
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,6,26,26,25
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,7,26,26,25
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,8,21,21,19
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,9,21,21,20
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2000_2019,2000,2019,10,14,14,13
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-10,23,23,22
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-9,31,31,30
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-8,31,31,30
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-7,36,36,35
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-6,36,36,35
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-5,43,43,41
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-4,43,43,41
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-3,49,49,47
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-2,49,49,47
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,-1,53,53,51
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,0,53,53,51
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,1,56,56,54
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,2,45,45,43
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,3,46,46,44
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,4,34,34,33
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,5,34,34,33
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,6,26,26,25
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,7,26,26,25
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,8,21,21,19
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,9,21,21,20
+internet,internet_users_pct,Individuals using Internet (% population),75,75,era_2005_2019,2005,2019,10,14,14,13
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-10,69,69,64
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-9,69,69,66
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-8,98,98,94
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-7,98,98,95
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-6,128,128,125
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-5,128,128,125
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-4,141,141,137
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-3,141,141,136
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-2,149,149,145
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,-1,149,149,146
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,0,149,149,147
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,1,149,149,147
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,2,143,143,139
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,3,143,143,141
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,4,132,132,130
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,5,132,132,130
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,6,123,123,120
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,7,123,123,119
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,8,104,104,102
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,9,104,104,103
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2000_2019,2000,2019,10,80,80,77
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-10,17,17,14
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-9,26,26,25
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-8,26,26,24
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-7,45,45,43
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-6,45,45,44
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-5,69,69,68
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-4,69,69,68
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-3,98,98,95
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-2,98,98,95
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,-1,128,128,126
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,0,128,128,126
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,1,141,141,139
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,2,135,135,131
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,3,143,143,141
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,4,132,132,130
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,5,132,132,130
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,6,123,123,120
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,7,123,123,119
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,8,104,104,102
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,9,104,104,103
+mobile,mobile_cell_subs_per100,Mobile cellular subscriptions per 100 people,75,75,era_2005_2019,2005,2019,10,80,80,77

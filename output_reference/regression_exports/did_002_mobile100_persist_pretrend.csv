@@ -1,0 +1,5 @@
+spec_id,outcome,lead_min,lead_max,chi2,df,p_value,return_code
+DID_002_anxiety_m100_persist_2005_2019,anxiety,-5,-1,12289.51215970192,55,0,0
+DID_002_depression_m100_persist_2005_2019,depression,-5,-1,2993.919954265153,55,0,0
+DID_002_schizophrenia_m100_persist_2005_2019,schizophrenia,-5,-1,13322.68348982398,55,0,0
+DID_002_unintentional_injuries_m100_persist_2005_2019,unintentional_injuries,-5,-1,10482.05399342679,55,0,0

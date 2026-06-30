@@ -1,0 +1,7 @@
+gbd_location_key,gbd_location_raw_examples,gbd_source_groups,gbd_causes,gbd_measures,gbd_rows,iso3,canonical_country,ict_country_key,ict_country_raw,gdp_country_key,gdp_country_raw,has_ict_country,has_gdp_country,country_data_status,country_match_method,manual_country_name,crosswalk_note
+cook_islands,Cook Islands,anxiety_selfharm,anxiety | self_harm,prevalence,2304,COK,Cook Islands,,,,,0,0,no_ict_gdp,manual_iso3,Cook Islands,
+ilhas_cook,Ilhas Cook,depression_all_ages_split | placebo,depression | schizophrenia | unintentional_injuries,incidence | prevalence,5376,COK,Cook Islands,,,,,0,0,no_ict_gdp,manual_iso3,Cook Islands,
+niue,Niue,anxiety_selfharm | depression_all_ages_split | placebo,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,NIU,Niue,,,,,0,0,no_ict_gdp,manual_iso3,Niue,
+taiwan,Taiwan,depression_all_ages_split | placebo,depression | schizophrenia | unintentional_injuries,incidence | prevalence,5376,TWN,Taiwan,,,,,0,0,no_ict_gdp,manual_iso3,Taiwan,
+taiwan_province_of_china,Taiwan (Province of China),anxiety_selfharm,anxiety | self_harm,prevalence,2304,TWN,Taiwan,,,,,0,0,no_ict_gdp,manual_iso3,Taiwan,
+tokelau,Tokelau,anxiety_selfharm | depression_all_ages_split | placebo,anxiety | depression | schizophrenia | self_harm | unintentional_injuries,incidence | prevalence,7680,TKL,Tokelau,,,,,0,0,no_ict_gdp,manual_iso3,Tokelau,

@@ -1,0 +1,217 @@
+sex_std,age_std,cause_std,iso3,canonical_country,age_start,age_end,first_treat_second_year,g_persist_period,first_persist_year,has_pre_g,has_post_g,first_att_support,context_risk_drop,context_flag,context_note,retained_after_joint_drop
+both,25_29,anxiety,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,anxiety,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,25_29,anxiety,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,anxiety,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,anxiety,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,anxiety,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,25_29,anxiety,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,25_29,anxiety,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,anxiety,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,anxiety,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,30_34,anxiety,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,anxiety,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,anxiety,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,anxiety,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,anxiety,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,anxiety,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,anxiety,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,anxiety,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,35_39,anxiety,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,anxiety,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,anxiety,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,anxiety,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,anxiety,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,anxiety,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,anxiety,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,anxiety,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,25_29,anxiety,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,anxiety,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,anxiety,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,anxiety,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,anxiety,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,anxiety,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,anxiety,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,anxiety,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,30_34,anxiety,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,anxiety,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,anxiety,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,anxiety,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,anxiety,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,anxiety,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,anxiety,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,anxiety,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,35_39,anxiety,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,anxiety,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,anxiety,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,anxiety,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,anxiety,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,anxiety,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,25_29,depression,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+both,25_29,depression,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,25_29,depression,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,depression,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,depression,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+both,25_29,depression,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,25_29,depression,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,25_29,depression,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,depression,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+both,30_34,depression,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,30_34,depression,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,depression,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,depression,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+both,30_34,depression,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,depression,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,30_34,depression,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,depression,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+both,35_39,depression,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+both,35_39,depression,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,depression,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,depression,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+both,35_39,depression,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,depression,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+both,35_39,depression,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,depression,BEN,Benin,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,BOL,Bolivia,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,KHM,Cambodia,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,CPV,Cape Verde,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,CRI,Costa Rica,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,CIV,Cote d'Ivoire,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,GHA,Ghana,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,IRQ,Iraq,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,MDA,Moldova,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,NIC,Nicaragua,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,TKM,Turkmenistan,25,29,1,2012,2011,0,1,0,0,,,1
+male,25_29,depression,CHN,China,25,29,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,25_29,depression,LSO,Lesotho,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,depression,MLI,Mali,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,depression,SEN,Senegal,25,29,0,2012,2012,1,1,1,0,,,1
+male,25_29,depression,IRN,Iran,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,depression,SDN,Sudan,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,25_29,depression,ZWE,Zimbabwe,25,29,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,depression,BEN,Benin,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,BOL,Bolivia,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,KHM,Cambodia,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,CPV,Cape Verde,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,CRI,Costa Rica,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,CIV,Cote d'Ivoire,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,GHA,Ghana,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,IRQ,Iraq,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,MDA,Moldova,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,NIC,Nicaragua,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,TKM,Turkmenistan,30,34,1,2012,2011,0,1,0,0,,,1
+male,30_34,depression,CHN,China,30,34,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,30_34,depression,LSO,Lesotho,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,depression,MLI,Mali,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,depression,SEN,Senegal,30,34,0,2012,2012,1,1,1,0,,,1
+male,30_34,depression,IRN,Iran,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,depression,SDN,Sudan,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,30_34,depression,ZWE,Zimbabwe,30,34,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,depression,BEN,Benin,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,BOL,Bolivia,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,KHM,Cambodia,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,CPV,Cape Verde,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,CRI,Costa Rica,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,CIV,Cote d'Ivoire,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,GHA,Ghana,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,IRQ,Iraq,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,MDA,Moldova,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,NIC,Nicaragua,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,TKM,Turkmenistan,35,39,1,2012,2011,0,1,0,0,,,1
+male,35_39,depression,CHN,China,35,39,0,2012,2012,1,1,1,0,large_country,Large country; check influence separately.,1
+male,35_39,depression,LSO,Lesotho,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,depression,MLI,Mali,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,depression,SEN,Senegal,35,39,0,2012,2012,1,1,1,0,,,1
+male,35_39,depression,IRN,Iran,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,depression,SDN,Sudan,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
+male,35_39,depression,ZWE,Zimbabwe,35,39,0,2012,2012,1,1,1,1,joint_drop_context_risk,"Joint context-risk exclusion country: Iran, Sudan, or Zimbabwe.",0
